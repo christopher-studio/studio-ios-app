@@ -1,0 +1,4646 @@
+[
+ {
+  "path": "anime/anime-dual.js",
+  "bytes": 6538
+ },
+ {
+  "path": "anime/app.js",
+  "bytes": 82304
+ },
+ {
+  "path": "anime/apple-touch-icon-b.png",
+  "bytes": 13548
+ },
+ {
+  "path": "anime/apple-touch-icon-c.png",
+  "bytes": 20107
+ },
+ {
+  "path": "anime/assets/mp4box.all.min.js",
+  "bytes": 147255
+ },
+ {
+  "path": "anime/assets/walk-engine.js",
+  "bytes": 8736
+ },
+ {
+  "path": "anime/assets/walk-ui.js",
+  "bytes": 5690
+ },
+ {
+  "path": "anime/assets/walk-worker.js",
+  "bytes": 3906
+ },
+ {
+  "path": "anime/assets/walk.css",
+  "bytes": 4378
+ },
+ {
+  "path": "anime/data-core.js",
+  "bytes": 731307
+ },
+ {
+  "path": "anime/data-detail-1.js",
+  "bytes": 2798765
+ },
+ {
+  "path": "anime/data-detail-2.js",
+  "bytes": 2791543
+ },
+ {
+  "path": "anime/data-detail-3.js",
+  "bytes": 2787134
+ },
+ {
+  "path": "anime/data-detail-4.js",
+  "bytes": 2793561
+ },
+ {
+  "path": "anime/data-detail-5.js",
+  "bytes": 428254
+ },
+ {
+  "path": "anime/data/seichi.json",
+  "bytes": 72570
+ },
+ {
+  "path": "anime/data/source-links.json",
+  "bytes": 391757
+ },
+ {
+  "path": "anime/data/studio-index.json",
+  "bytes": 350374
+ },
+ {
+  "path": "anime/data/theme-song-links.json",
+  "bytes": 1841
+ },
+ {
+  "path": "anime/data/voice-actors.json",
+  "bytes": 143361
+ },
+ {
+  "path": "anime/elements-addon.css",
+  "bytes": 1023
+ },
+ {
+  "path": "anime/elements-addon.js",
+  "bytes": 14930
+ },
+ {
+  "path": "anime/icon-192-b.png",
+  "bytes": 14206
+ },
+ {
+  "path": "anime/icon-192-c.png",
+  "bytes": 20988
+ },
+ {
+  "path": "anime/icon-512-b.png",
+  "bytes": 48360
+ },
+ {
+  "path": "anime/icon-512-c.png",
+  "bytes": 84001
+ },
+ {
+  "path": "anime/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "anime/index.html",
+  "bytes": 27724
+ },
+ {
+  "path": "anime/manifest-b.webmanifest",
+  "bytes": 394
+ },
+ {
+  "path": "anime/manifest-c.webmanifest",
+  "bytes": 394
+ },
+ {
+  "path": "anime/manifest.webmanifest",
+  "bytes": 290
+ },
+ {
+  "path": "anime/relations-addon.js",
+  "bytes": 21197
+ },
+ {
+  "path": "anime/relations-data.js",
+  "bytes": 51567
+ },
+ {
+  "path": "anime/songs-data.js",
+  "bytes": 665002
+ },
+ {
+  "path": "anime/studios-data.js",
+  "bytes": 1634562
+ },
+ {
+  "path": "anime/study-data.js",
+  "bytes": 90824
+ },
+ {
+  "path": "apple-touch-icon-b.png",
+  "bytes": 18886
+ },
+ {
+  "path": "apple-touch-icon-c.png",
+  "bytes": 23073
+ },
+ {
+  "path": "apple-touch-icon.png",
+  "bytes": 46755
+ },
+ {
+  "path": "art/app.js",
+  "bytes": 36601
+ },
+ {
+  "path": "art/art-dual.js",
+  "bytes": 9468
+ },
+ {
+  "path": "art/collections.css",
+  "bytes": 1734
+ },
+ {
+  "path": "art/collections.js",
+  "bytes": 20530
+ },
+ {
+  "path": "art/data.js",
+  "bytes": 981245
+ },
+ {
+  "path": "art/entrance-depth.js",
+  "bytes": 8130
+ },
+ {
+  "path": "art/flipside-art.js",
+  "bytes": 47115
+ },
+ {
+  "path": "art/globe-countries.js",
+  "bytes": 58464
+ },
+ {
+  "path": "art/globe-data.js",
+  "bytes": 32105
+ },
+ {
+  "path": "art/globe-ich-data.js",
+  "bytes": 27085
+ },
+ {
+  "path": "art/globe.js",
+  "bytes": 77296
+ },
+ {
+  "path": "art/GLTFLoader.js",
+  "bytes": 108599
+ },
+ {
+  "path": "art/heritage-data.js",
+  "bytes": 1177923
+ },
+ {
+  "path": "art/heritage.js",
+  "bytes": 20491
+ },
+ {
+  "path": "art/ich-core.js",
+  "bytes": 398785
+ },
+ {
+  "path": "art/ich-detail-1.js",
+  "bytes": 1699340
+ },
+ {
+  "path": "art/ich-detail-2.js",
+  "bytes": 1637949
+ },
+ {
+  "path": "art/index.html",
+  "bytes": 42888
+ },
+ {
+  "path": "art/models3d.js",
+  "bytes": 4030
+ },
+ {
+  "path": "art/museum.js",
+  "bytes": 184766
+ },
+ {
+  "path": "art/museums-data.js",
+  "bytes": 242353
+ },
+ {
+  "path": "art/study.js",
+  "bytes": 27272
+ },
+ {
+  "path": "art/three.min.js",
+  "bytes": 607784
+ },
+ {
+  "path": "art/whc-core.js",
+  "bytes": 614479
+ },
+ {
+  "path": "art/whc-detail-1.js",
+  "bytes": 2196378
+ },
+ {
+  "path": "art/whc-detail-2.js",
+  "bytes": 2197838
+ },
+ {
+  "path": "art/whc-detail-3.js",
+  "bytes": 1853101
+ },
+ {
+  "path": "art/wonders-data.js",
+  "bytes": 44547
+ },
+ {
+  "path": "brain/apple-touch-icon-b.png",
+  "bytes": 21450
+ },
+ {
+  "path": "brain/apple-touch-icon-c.png",
+  "bytes": 20759
+ },
+ {
+  "path": "brain/assets/bn-meta.js",
+  "bytes": 1112156
+ },
+ {
+  "path": "brain/assets/brain-data.js",
+  "bytes": 116414
+ },
+ {
+  "path": "brain/assets/brain-features.js",
+  "bytes": 58762
+ },
+ {
+  "path": "brain/assets/brain-lenses.js",
+  "bytes": 143519
+ },
+ {
+  "path": "brain/assets/brain-map3d-data.js",
+  "bytes": 127990
+ },
+ {
+  "path": "brain/assets/brain-map3d-three.min.js",
+  "bytes": 603562
+ },
+ {
+  "path": "brain/assets/brain-map3d.js",
+  "bytes": 73301
+ },
+ {
+  "path": "brain/assets/brain-review.js",
+  "bytes": 41114
+ },
+ {
+  "path": "brain/assets/brain-shell-data.js",
+  "bytes": 262320
+ },
+ {
+  "path": "brain/assets/earth-data.js",
+  "bytes": 18249
+ },
+ {
+  "path": "brain/assets/library-data.js",
+  "bytes": 11929689
+ },
+ {
+  "path": "brain/assets/library-i18n-3.js",
+  "bytes": 5190598
+ },
+ {
+  "path": "brain/assets/library-i18n-de-2.js",
+  "bytes": 904405
+ },
+ {
+  "path": "brain/assets/library-i18n-de.js",
+  "bytes": 556968
+ },
+ {
+  "path": "brain/assets/library-i18n-en-2.js",
+  "bytes": 802762
+ },
+ {
+  "path": "brain/assets/library-i18n-en.js",
+  "bytes": 491622
+ },
+ {
+  "path": "brain/assets/library-i18n-es-2.js",
+  "bytes": 903971
+ },
+ {
+  "path": "brain/assets/library-i18n-es.js",
+  "bytes": 553938
+ },
+ {
+  "path": "brain/assets/library-i18n-fr-2.js",
+  "bytes": 943974
+ },
+ {
+  "path": "brain/assets/library-i18n-fr.js",
+  "bytes": 577326
+ },
+ {
+  "path": "brain/assets/library-i18n-it-2.js",
+  "bytes": 885250
+ },
+ {
+  "path": "brain/assets/library-i18n-it.js",
+  "bytes": 544257
+ },
+ {
+  "path": "brain/assets/library-i18n-ko-2.js",
+  "bytes": 849945
+ },
+ {
+  "path": "brain/assets/library-i18n-ko.js",
+  "bytes": 491457
+ },
+ {
+  "path": "brain/assets/library-i18n-pt-2.js",
+  "bytes": 870501
+ },
+ {
+  "path": "brain/assets/library-i18n-pt.js",
+  "bytes": 535483
+ },
+ {
+  "path": "brain/assets/library-i18n-zh-2.js",
+  "bytes": 699289
+ },
+ {
+  "path": "brain/assets/library-i18n-zh.js",
+  "bytes": 394208
+ },
+ {
+  "path": "brain/assets/library-i18n-zht-2.js",
+  "bytes": 703399
+ },
+ {
+  "path": "brain/assets/library-i18n-zht.js",
+  "bytes": 396670
+ },
+ {
+  "path": "brain/assets/nobel-cards.js",
+  "bytes": 2352435
+ },
+ {
+  "path": "brain/assets/stars-data.js",
+  "bytes": 6862
+ },
+ {
+  "path": "brain/brain-dual.js",
+  "bytes": 8582
+ },
+ {
+  "path": "brain/elements-addon.css",
+  "bytes": 537
+ },
+ {
+  "path": "brain/elements-addon.js",
+  "bytes": 11417
+ },
+ {
+  "path": "brain/elements-data.js",
+  "bytes": 792545
+ },
+ {
+  "path": "brain/icon-192-b.png",
+  "bytes": 20697
+ },
+ {
+  "path": "brain/icon-192-c.png",
+  "bytes": 20500
+ },
+ {
+  "path": "brain/icon-512-b.png",
+  "bytes": 62892
+ },
+ {
+  "path": "brain/icon-512-c.png",
+  "bytes": 76187
+ },
+ {
+  "path": "brain/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "brain/index.html",
+  "bytes": 478451
+ },
+ {
+  "path": "brain/library-en.js",
+  "bytes": 862826
+ },
+ {
+  "path": "brain/loading.js",
+  "bytes": 10721
+ },
+ {
+  "path": "brain/manifest-b.webmanifest",
+  "bytes": 586
+ },
+ {
+  "path": "brain/manifest-c.webmanifest",
+  "bytes": 586
+ },
+ {
+  "path": "brain/manifest.webmanifest",
+  "bytes": 581
+ },
+ {
+  "path": "changelog/changelog-data.js",
+  "bytes": 259812
+ },
+ {
+  "path": "changelog/index.html",
+  "bytes": 17797
+ },
+ {
+  "path": "civ/app.js",
+  "bytes": 42087
+ },
+ {
+  "path": "civ/data-content.js",
+  "bytes": 1319299
+ },
+ {
+  "path": "civ/data.js",
+  "bytes": 52666
+ },
+ {
+  "path": "civ/index.html",
+  "bytes": 15145
+ },
+ {
+  "path": "cocktails/apple-touch-icon-b.png",
+  "bytes": 20403
+ },
+ {
+  "path": "cocktails/apple-touch-icon-c.png",
+  "bytes": 23063
+ },
+ {
+  "path": "cocktails/bar-culture.js",
+  "bytes": 2952770
+ },
+ {
+  "path": "cocktails/cocktails-dual.js",
+  "bytes": 8984
+ },
+ {
+  "path": "cocktails/cocktails-i18n-de.js",
+  "bytes": 366404
+ },
+ {
+  "path": "cocktails/cocktails-i18n-en.js",
+  "bytes": 13330
+ },
+ {
+  "path": "cocktails/cocktails-i18n-es.js",
+  "bytes": 353285
+ },
+ {
+  "path": "cocktails/cocktails-i18n-fr.js",
+  "bytes": 368499
+ },
+ {
+  "path": "cocktails/cocktails-i18n-it.js",
+  "bytes": 373578
+ },
+ {
+  "path": "cocktails/cocktails-i18n-ja.js",
+  "bytes": 425180
+ },
+ {
+  "path": "cocktails/cocktails-i18n-ko.js",
+  "bytes": 415691
+ },
+ {
+  "path": "cocktails/cocktails-i18n-pt.js",
+  "bytes": 339274
+ },
+ {
+  "path": "cocktails/cocktails-i18n-zh.js",
+  "bytes": 345516
+ },
+ {
+  "path": "cocktails/cocktails-i18n-zht.js",
+  "bytes": 332074
+ },
+ {
+  "path": "cocktails/craft.html",
+  "bytes": 33397
+ },
+ {
+  "path": "cocktails/data-conversions.js",
+  "bytes": 174794
+ },
+ {
+  "path": "cocktails/data-origins.js",
+  "bytes": 33036
+ },
+ {
+  "path": "cocktails/data-taste.js",
+  "bytes": 106025
+ },
+ {
+  "path": "cocktails/elements-addon.css",
+  "bytes": 1267
+ },
+ {
+  "path": "cocktails/elements-addon.js",
+  "bytes": 10871
+ },
+ {
+  "path": "cocktails/flipside-cocktails.js",
+  "bytes": 31704
+ },
+ {
+  "path": "cocktails/icon-192-b.png",
+  "bytes": 20080
+ },
+ {
+  "path": "cocktails/icon-192-c.png",
+  "bytes": 23388
+ },
+ {
+  "path": "cocktails/icon-512-b.png",
+  "bytes": 59830
+ },
+ {
+  "path": "cocktails/icon-512-c.png",
+  "bytes": 78266
+ },
+ {
+  "path": "cocktails/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "cocktails/index.html",
+  "bytes": 3632880
+ },
+ {
+  "path": "cocktails/manifest-b.webmanifest",
+  "bytes": 585
+ },
+ {
+  "path": "cocktails/manifest-c.webmanifest",
+  "bytes": 585
+ },
+ {
+  "path": "cocktails/manifest.webmanifest",
+  "bytes": 580
+ },
+ {
+  "path": "cocktails/nc1.css",
+  "bytes": 1516
+ },
+ {
+  "path": "cocktails/nc1.js",
+  "bytes": 5345
+ },
+ {
+  "path": "comics/app.js",
+  "bytes": 20112
+ },
+ {
+  "path": "comics/data-core.js",
+  "bytes": 319865
+ },
+ {
+  "path": "comics/data-detail-1.js",
+  "bytes": 2424248
+ },
+ {
+  "path": "comics/data-detail-2.js",
+  "bytes": 2477642
+ },
+ {
+  "path": "comics/data-detail-3.js",
+  "bytes": 2252730
+ },
+ {
+  "path": "comics/data-detail-4.js",
+  "bytes": 2311552
+ },
+ {
+  "path": "comics/data-detail-5.js",
+  "bytes": 1593001
+ },
+ {
+  "path": "comics/elements-addon.js",
+  "bytes": 42132
+ },
+ {
+  "path": "comics/elements-data.js",
+  "bytes": 334963
+ },
+ {
+  "path": "comics/elements-links.js",
+  "bytes": 147602
+ },
+ {
+  "path": "comics/extras-data.js",
+  "bytes": 564807
+ },
+ {
+  "path": "comics/index.html",
+  "bytes": 59016
+ },
+ {
+  "path": "comics/manifest.webmanifest",
+  "bytes": 362
+ },
+ {
+  "path": "comics/volumes-addon.js",
+  "bytes": 22191
+ },
+ {
+  "path": "comics/volumes-data.js",
+  "bytes": 2575542
+ },
+ {
+  "path": "credits/credits-data.js",
+  "bytes": 162745
+ },
+ {
+  "path": "credits/index.html",
+  "bytes": 26405
+ },
+ {
+  "path": "earth/app.js",
+  "bytes": 39817
+ },
+ {
+  "path": "earth/data.js",
+  "bytes": 450636
+ },
+ {
+  "path": "earth/index.html",
+  "bytes": 16290
+ },
+ {
+  "path": "earth/photo-expand.js",
+  "bytes": 5250
+ },
+ {
+  "path": "emergency/emergency-data.js",
+  "bytes": 10283
+ },
+ {
+  "path": "emergency/index.html",
+  "bytes": 16922
+ },
+ {
+  "path": "favicon-32.png",
+  "bytes": 1711
+ },
+ {
+  "path": "favicon.svg",
+  "bytes": 49879
+ },
+ {
+  "path": "fillers/index.html",
+  "bytes": 140257
+ },
+ {
+  "path": "film/apple-touch-icon-b.png",
+  "bytes": 17142
+ },
+ {
+  "path": "film/apple-touch-icon-c.png",
+  "bytes": 18705
+ },
+ {
+  "path": "film/data/awards.json",
+  "bytes": 141738
+ },
+ {
+  "path": "film/data/filming-locations.json",
+  "bytes": 170498
+ },
+ {
+  "path": "film/data/genealogy.json",
+  "bytes": 33396
+ },
+ {
+  "path": "film/data/series-relations.json",
+  "bytes": 119905
+ },
+ {
+  "path": "film/data/soundtrack-links.json",
+  "bytes": 2524
+ },
+ {
+  "path": "film/elements-addon.css",
+  "bytes": 940
+ },
+ {
+  "path": "film/elements-addon.js",
+  "bytes": 18044
+ },
+ {
+  "path": "film/enrich-data.js",
+  "bytes": 717090
+ },
+ {
+  "path": "film/film-defaults.js",
+  "bytes": 3033
+ },
+ {
+  "path": "film/film-dual.js",
+  "bytes": 7856
+ },
+ {
+  "path": "film/films-data-1.js",
+  "bytes": 2959000
+ },
+ {
+  "path": "film/films-data-2.js",
+  "bytes": 2954943
+ },
+ {
+  "path": "film/films-data-3.js",
+  "bytes": 3033044
+ },
+ {
+  "path": "film/films-meta.js",
+  "bytes": 58471
+ },
+ {
+  "path": "film/icon-192-b.png",
+  "bytes": 17575
+ },
+ {
+  "path": "film/icon-192-c.png",
+  "bytes": 17858
+ },
+ {
+  "path": "film/icon-512-b.png",
+  "bytes": 60269
+ },
+ {
+  "path": "film/icon-512-c.png",
+  "bytes": 70429
+ },
+ {
+  "path": "film/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "film/index.html",
+  "bytes": 331510
+ },
+ {
+  "path": "film/industry-addon.js",
+  "bytes": 5569
+ },
+ {
+  "path": "film/industry-data.js",
+  "bytes": 92992
+ },
+ {
+  "path": "film/industry-data2.js",
+  "bytes": 18799
+ },
+ {
+  "path": "film/industry-data3.js",
+  "bytes": 18912
+ },
+ {
+  "path": "film/lens-data.js",
+  "bytes": 2967014
+ },
+ {
+  "path": "film/lens2-data.js",
+  "bytes": 213065
+ },
+ {
+  "path": "film/manifest-b.webmanifest",
+  "bytes": 575
+ },
+ {
+  "path": "film/manifest-c.webmanifest",
+  "bytes": 575
+ },
+ {
+  "path": "film/manifest.webmanifest",
+  "bytes": 570
+ },
+ {
+  "path": "film/study-data.js",
+  "bytes": 69650
+ },
+ {
+  "path": "free-atlas/apple-touch-icon-b.png",
+  "bytes": 20197
+ },
+ {
+  "path": "free-atlas/apple-touch-icon-c.png",
+  "bytes": 22675
+ },
+ {
+  "path": "free-atlas/atlas-data-de.js",
+  "bytes": 454153
+ },
+ {
+  "path": "free-atlas/atlas-data-es.js",
+  "bytes": 440269
+ },
+ {
+  "path": "free-atlas/atlas-data-fr.js",
+  "bytes": 474749
+ },
+ {
+  "path": "free-atlas/atlas-data-it.js",
+  "bytes": 451764
+ },
+ {
+  "path": "free-atlas/atlas-data-ko.js",
+  "bytes": 397235
+ },
+ {
+  "path": "free-atlas/atlas-data-pt.js",
+  "bytes": 432487
+ },
+ {
+  "path": "free-atlas/atlas-data-zh.js",
+  "bytes": 346432
+ },
+ {
+  "path": "free-atlas/atlas-data-zht.js",
+  "bytes": 340524
+ },
+ {
+  "path": "free-atlas/atlas-img.js",
+  "bytes": 3716085
+ },
+ {
+  "path": "free-atlas/corridor-data.js",
+  "bytes": 58478
+ },
+ {
+  "path": "free-atlas/corridor.html",
+  "bytes": 27945
+ },
+ {
+  "path": "free-atlas/elements-addon.css",
+  "bytes": 562
+ },
+ {
+  "path": "free-atlas/elements-addon.js",
+  "bytes": 10459
+ },
+ {
+  "path": "free-atlas/film-worker.js",
+  "bytes": 3395
+ },
+ {
+  "path": "free-atlas/free-atlas-dual.js",
+  "bytes": 6738
+ },
+ {
+  "path": "free-atlas/icon-192-b.png",
+  "bytes": 20751
+ },
+ {
+  "path": "free-atlas/icon-192-c.png",
+  "bytes": 24229
+ },
+ {
+  "path": "free-atlas/icon-512-b.png",
+  "bytes": 64315
+ },
+ {
+  "path": "free-atlas/icon-512-c.png",
+  "bytes": 88418
+ },
+ {
+  "path": "free-atlas/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "free-atlas/index.html",
+  "bytes": 1028095
+ },
+ {
+  "path": "free-atlas/manifest-b.webmanifest",
+  "bytes": 587
+ },
+ {
+  "path": "free-atlas/manifest-c.webmanifest",
+  "bytes": 587
+ },
+ {
+  "path": "free-atlas/manifest.webmanifest",
+  "bytes": 581
+ },
+ {
+  "path": "free-atlas/mp4box.all.min.js",
+  "bytes": 147255
+ },
+ {
+  "path": "free-atlas/place-photos.json",
+  "bytes": 23410
+ },
+ {
+  "path": "free-atlas/ride.html",
+  "bytes": 12035
+ },
+ {
+  "path": "free-atlas/three.module.min.js",
+  "bytes": 670681
+ },
+ {
+  "path": "free-atlas/versions.json",
+  "bytes": 12003
+ },
+ {
+  "path": "free-atlas/walk.html",
+  "bytes": 18478
+ },
+ {
+  "path": "games/data-core.js",
+  "bytes": 123061
+ },
+ {
+  "path": "games/data-detail.js",
+  "bytes": 253322
+ },
+ {
+  "path": "games/index.html",
+  "bytes": 46358
+ },
+ {
+  "path": "glossary/glossary-data.js",
+  "bytes": 1364798
+ },
+ {
+  "path": "glossary/index.html",
+  "bytes": 23353
+ },
+ {
+  "path": "icon-192-b.png",
+  "bytes": 18691
+ },
+ {
+  "path": "icon-192-c.png",
+  "bytes": 24046
+ },
+ {
+  "path": "icon-192.png",
+  "bytes": 52582
+ },
+ {
+  "path": "icon-512-b.png",
+  "bytes": 66128
+ },
+ {
+  "path": "icon-512-c.png",
+  "bytes": 79605
+ },
+ {
+  "path": "icon-512.png",
+  "bytes": 312913
+ },
+ {
+  "path": "icon-door-tall.jpg",
+  "bytes": 199340
+ },
+ {
+  "path": "icon-door-wide.jpg",
+  "bytes": 200169
+ },
+ {
+  "path": "icon-maskable-512.png",
+  "bytes": 212842
+ },
+ {
+  "path": "icon-picker.js",
+  "bytes": 33791
+ },
+ {
+  "path": "index.html",
+  "bytes": 862755
+ },
+ {
+  "path": "law/app.js",
+  "bytes": 80963
+ },
+ {
+  "path": "law/data.js",
+  "bytes": 290467
+ },
+ {
+  "path": "law/index.html",
+  "bytes": 12721
+ },
+ {
+  "path": "listen/abba-dancing-queen/index.html",
+  "bytes": 7610
+ },
+ {
+  "path": "listen/adam-levine-maroon-5-this-love/index.html",
+  "bytes": 7628
+ },
+ {
+  "path": "listen/adele-someone-like-you/index.html",
+  "bytes": 7625
+ },
+ {
+  "path": "listen/ado-song-137/index.html",
+  "bytes": 7645
+ },
+ {
+  "path": "listen/aespa-next-level/index.html",
+  "bytes": 7598
+ },
+ {
+  "path": "listen/aimer-song-142/index.html",
+  "bytes": 7632
+ },
+ {
+  "path": "listen/alanis-morissette-ironic/index.html",
+  "bytes": 7614
+ },
+ {
+  "path": "listen/alicia-keys-fallin/index.html",
+  "bytes": 7611
+ },
+ {
+  "path": "listen/amalia-rodrigues-gaivota/index.html",
+  "bytes": 7619
+ },
+ {
+  "path": "listen/amy-winehouse-back-to-black/index.html",
+  "bytes": 7894
+ },
+ {
+  "path": "listen/aretha-franklin-respect/index.html",
+  "bytes": 7868
+ },
+ {
+  "path": "listen/ariana-grande-thank-u-next/index.html",
+  "bytes": 7636
+ },
+ {
+  "path": "listen/aurora-runaway/index.html",
+  "bytes": 7586
+ },
+ {
+  "path": "listen/ayumu-imazu-song-151/index.html",
+  "bytes": 7606
+ },
+ {
+  "path": "listen/b-b-king-the-thrill-is-gone/index.html",
+  "bytes": 7907
+ },
+ {
+  "path": "listen/bad-bunny-titi-me-pregunto/index.html",
+  "bytes": 7364
+ },
+ {
+  "path": "listen/barbra-streisand-the-way-we-were/index.html",
+  "bytes": 7651
+ },
+ {
+  "path": "listen/barry-gibb-bee-gees-stayin-alive/index.html",
+  "bytes": 7663
+ },
+ {
+  "path": "listen/bessie-smith-downhearted-blues/index.html",
+  "bytes": 7649
+ },
+ {
+  "path": "listen/beyonce-crazy-in-love/index.html",
+  "bytes": 7893
+ },
+ {
+  "path": "listen/beyonce-halo/index.html",
+  "bytes": 7832
+ },
+ {
+  "path": "listen/bigbang-fantastic-baby/index.html",
+  "bytes": 7622
+ },
+ {
+  "path": "listen/billie-eilish-bad-guy/index.html",
+  "bytes": 7604
+ },
+ {
+  "path": "listen/billie-holiday-strange-fruit/index.html",
+  "bytes": 7894
+ },
+ {
+  "path": "listen/billy-joel-piano-man/index.html",
+  "bytes": 7608
+ },
+ {
+  "path": "listen/bing-crosby-white-christmas/index.html",
+  "bytes": 7637
+ },
+ {
+  "path": "listen/bjork-hyperballad/index.html",
+  "bytes": 7604
+ },
+ {
+  "path": "listen/blackpink-ddu-du-ddu-du/index.html",
+  "bytes": 7625
+ },
+ {
+  "path": "listen/boa-no-1/index.html",
+  "bytes": 7566
+ },
+ {
+  "path": "listen/bob-dylan-like-a-rolling-stone/index.html",
+  "bytes": 7655
+ },
+ {
+  "path": "listen/bob-marley-no-woman-no-cry/index.html",
+  "bytes": 7660
+ },
+ {
+  "path": "listen/bob-marley-redemption-song/index.html",
+  "bytes": 7656
+ },
+ {
+  "path": "listen/bono-u2-with-or-without-you/index.html",
+  "bytes": 7905
+ },
+ {
+  "path": "listen/brenda-lee-rockin-around-the-christmas-tree/index.html",
+  "bytes": 7741
+ },
+ {
+  "path": "listen/britney-spears-baby-one-more-time/index.html",
+  "bytes": 7675
+ },
+ {
+  "path": "listen/bruce-springsteen-born-to-run/index.html",
+  "bytes": 7896
+ },
+ {
+  "path": "listen/bruno-mars-just-the-way-you-are/index.html",
+  "bytes": 7658
+ },
+ {
+  "path": "listen/bruno-mars-uptown-funk/index.html",
+  "bytes": 7630
+ },
+ {
+  "path": "listen/bts-dynamite/index.html",
+  "bytes": 7582
+ },
+ {
+  "path": "listen/buddy-holly-that-ll-be-the-day/index.html",
+  "bytes": 7668
+ },
+ {
+  "path": "listen/carole-king-it-s-too-late/index.html",
+  "bytes": 7644
+ },
+ {
+  "path": "listen/celia-cruz-la-vida-es-un-carnaval/index.html",
+  "bytes": 7673
+ },
+ {
+  "path": "listen/celine-dion-my-heart-will-go-on/index.html",
+  "bytes": 7661
+ },
+ {
+  "path": "listen/chet-baker-my-funny-valentine/index.html",
+  "bytes": 7907
+ },
+ {
+  "path": "listen/chris-martin-coldplay-yellow/index.html",
+  "bytes": 7613
+ },
+ {
+  "path": "listen/christina-aguilera-beautiful/index.html",
+  "bytes": 7630
+ },
+ {
+  "path": "listen/chuck-berry-johnny-b-goode/index.html",
+  "bytes": 7637
+ },
+ {
+  "path": "listen/connie-francis-who-s-sorry-now/index.html",
+  "bytes": 7669
+ },
+ {
+  "path": "listen/creepy-nuts-r-dj-bling-bang-bang-born/index.html",
+  "bytes": 7708
+ },
+ {
+  "path": "listen/cyndi-lauper-girls-just-want-to-have-fun/index.html",
+  "bytes": 7702
+ },
+ {
+  "path": "listen/daft-punk-around-the-world/index.html",
+  "bytes": 7662
+ },
+ {
+  "path": "listen/daft-punk-get-lucky/index.html",
+  "bytes": 7627
+ },
+ {
+  "path": "listen/damiano-david-maneskin-zitti-e-buoni/index.html",
+  "bytes": 7374
+ },
+ {
+  "path": "listen/daryl-hall-hall-and-oates-you-make-my-dreams/index.html",
+  "bytes": 7393
+ },
+ {
+  "path": "listen/david-bowie-life-on-mars/index.html",
+  "bytes": 7627
+ },
+ {
+  "path": "listen/dean-martin-that-s-amore/index.html",
+  "bytes": 7641
+ },
+ {
+  "path": "listen/diana-ross-ain-t-no-mountain-high-enough/index.html",
+  "bytes": 7739
+ },
+ {
+  "path": "listen/diana-ross-stop-in-the-name-of-love/index.html",
+  "bytes": 7686
+ },
+ {
+  "path": "listen/dinah-washington-what-a-diff-rence-a-day-makes/index.html",
+  "bytes": 7420
+ },
+ {
+  "path": "listen/dionne-warwick-walk-on-by/index.html",
+  "bytes": 7621
+ },
+ {
+  "path": "listen/dolly-parton-i-will-always-love-you/index.html",
+  "bytes": 7674
+ },
+ {
+  "path": "listen/dolly-parton-jolene/index.html",
+  "bytes": 7594
+ },
+ {
+  "path": "listen/donna-summer-i-feel-love/index.html",
+  "bytes": 7624
+ },
+ {
+  "path": "listen/drake-hotline-bling/index.html",
+  "bytes": 7613
+ },
+ {
+  "path": "listen/dua-lipa-levitating/index.html",
+  "bytes": 7607
+ },
+ {
+  "path": "listen/ed-sheeran-shape-of-you/index.html",
+  "bytes": 7620
+ },
+ {
+  "path": "listen/edith-piaf-la-vie-en-rose/index.html",
+  "bytes": 7633
+ },
+ {
+  "path": "listen/ella-fitzgerald-a-tisket-a-tasket/index.html",
+  "bytes": 7921
+ },
+ {
+  "path": "listen/elton-john-your-song/index.html",
+  "bytes": 7865
+ },
+ {
+  "path": "listen/elvis-presley-hound-dog/index.html",
+  "bytes": 7872
+ },
+ {
+  "path": "listen/eminem-lose-yourself/index.html",
+  "bytes": 7613
+ },
+ {
+  "path": "listen/eric-clapton-layla/index.html",
+  "bytes": 7605
+ },
+ {
+  "path": "listen/etta-james-at-last/index.html",
+  "bytes": 7855
+ },
+ {
+  "path": "listen/fela-kuti-zombie/index.html",
+  "bytes": 7588
+ },
+ {
+  "path": "listen/florence-welch-florence-the-machine-dog-days-are-over/index.html",
+  "bytes": 7716
+ },
+ {
+  "path": "listen/frank-sinatra-my-way/index.html",
+  "bytes": 7859
+ },
+ {
+  "path": "listen/frank-sinatra-that-s-life/index.html",
+  "bytes": 7642
+ },
+ {
+  "path": "listen/freddie-mercury-bohemian-rhapsody/index.html",
+  "bytes": 7650
+ },
+ {
+  "path": "listen/fujii-kaze-song-141/index.html",
+  "bytes": 7732
+ },
+ {
+  "path": "listen/george-michael-faith/index.html",
+  "bytes": 7595
+ },
+ {
+  "path": "listen/girls-generation-gee/index.html",
+  "bytes": 7643
+ },
+ {
+  "path": "listen/h-o-t-candy/index.html",
+  "bytes": 7574
+ },
+ {
+  "path": "listen/hank-williams-your-cheatin-heart/index.html",
+  "bytes": 7939
+ },
+ {
+  "path": "listen/harry-styles-as-it-was/index.html",
+  "bytes": 7614
+ },
+ {
+  "path": "listen/hibari-misora-song-116/index.html",
+  "bytes": 7776
+ },
+ {
+  "path": "listen/hikaru-utada-first-love/index.html",
+  "bytes": 7659
+ },
+ {
+  "path": "listen/howlin-wolf-smokestack-lightnin/index.html",
+  "bytes": 7953
+ },
+ {
+  "path": "listen/idina-menzel-let-it-go/index.html",
+  "bytes": 7301
+ },
+ {
+  "path": "listen/ikura-yoasobi-song-136/index.html",
+  "bytes": 7654
+ },
+ {
+  "path": "listen/illit-magnetic/index.html",
+  "bytes": 7588
+ },
+ {
+  "path": "listen/index.html",
+  "bytes": 33396
+ },
+ {
+  "path": "listen/ive-love-dive/index.html",
+  "bytes": 7587
+ },
+ {
+  "path": "listen/james-brown-papa-s-got-a-brand-new-bag/index.html",
+  "bytes": 7708
+ },
+ {
+  "path": "listen/james-brown-please-please-please/index.html",
+  "bytes": 7931
+ },
+ {
+  "path": "listen/janis-joplin-piece-of-my-heart/index.html",
+  "bytes": 7676
+ },
+ {
+  "path": "listen/jay-z-99-problems/index.html",
+  "bytes": 7601
+ },
+ {
+  "path": "listen/jay-z-empire-state-of-mind/index.html",
+  "bytes": 7663
+ },
+ {
+  "path": "listen/jerry-lee-lewis-great-balls-of-fire/index.html",
+  "bytes": 7930
+ },
+ {
+  "path": "listen/jim-morrison-light-my-fire/index.html",
+  "bytes": 7628
+ },
+ {
+  "path": "listen/jimi-hendrix-all-along-the-watchtower/index.html",
+  "bytes": 7684
+ },
+ {
+  "path": "listen/jimmie-rodgers-blue-yodel-no-1-t-for-texas/index.html",
+  "bytes": 7715
+ },
+ {
+  "path": "listen/joan-baez-diamonds-and-rust/index.html",
+  "bytes": 7650
+ },
+ {
+  "path": "listen/john-lee-hooker-boom-boom/index.html",
+  "bytes": 7880
+ },
+ {
+  "path": "listen/john-lennon-a-day-in-the-life/index.html",
+  "bytes": 7908
+ },
+ {
+  "path": "listen/john-lennon-imagine/index.html",
+  "bytes": 7609
+ },
+ {
+  "path": "listen/johnny-cash-hurt/index.html",
+  "bytes": 7583
+ },
+ {
+  "path": "listen/johnny-cash-i-walk-the-line/index.html",
+  "bytes": 7636
+ },
+ {
+  "path": "listen/joni-mitchell-both-sides-now/index.html",
+  "bytes": 7644
+ },
+ {
+  "path": "listen/judy-garland-over-the-rainbow/index.html",
+  "bytes": 7649
+ },
+ {
+  "path": "listen/justin-bieber-sorry/index.html",
+  "bytes": 7597
+ },
+ {
+  "path": "listen/justin-timberlake-cry-me-a-river/index.html",
+  "bytes": 7652
+ },
+ {
+  "path": "listen/kanye-west-ye-gold-digger/index.html",
+  "bytes": 7641
+ },
+ {
+  "path": "listen/kanye-west-ye-stronger/index.html",
+  "bytes": 7610
+ },
+ {
+  "path": "listen/katy-perry-firework/index.html",
+  "bytes": 7601
+ },
+ {
+  "path": "listen/keisuke-kuwata-southern-all-stars-song-149/index.html",
+  "bytes": 7808
+ },
+ {
+  "path": "listen/kendrick-lamar-alright/index.html",
+  "bytes": 7607
+ },
+ {
+  "path": "listen/kendrick-lamar-humble/index.html",
+  "bytes": 7606
+ },
+ {
+  "path": "listen/kenny-burrell-midnight-blue/index.html",
+  "bytes": 7633
+ },
+ {
+  "path": "listen/kenshi-yonezu-iris-out/index.html",
+  "bytes": 7642
+ },
+ {
+  "path": "listen/kenshi-yonezu-lemon/index.html",
+  "bytes": 7627
+ },
+ {
+  "path": "listen/kurt-cobain-smells-like-teen-spirit/index.html",
+  "bytes": 7674
+ },
+ {
+  "path": "listen/lady-gaga-bad-romance/index.html",
+  "bytes": 7872
+ },
+ {
+  "path": "listen/lady-gaga-shallow/index.html",
+  "bytes": 7592
+ },
+ {
+  "path": "listen/lana-del-rey-video-games/index.html",
+  "bytes": 7624
+ },
+ {
+  "path": "listen/lata-mangeshkar-lag-ja-gale/index.html",
+  "bytes": 7346
+ },
+ {
+  "path": "listen/lauryn-hill-doo-wop-that-thing/index.html",
+  "bytes": 7662
+ },
+ {
+  "path": "listen/lead-belly-midnight-special/index.html",
+  "bytes": 7640
+ },
+ {
+  "path": "listen/leonard-cohen-hallelujah/index.html",
+  "bytes": 7620
+ },
+ {
+  "path": "listen/little-richard-tutti-frutti/index.html",
+  "bytes": 7892
+ },
+ {
+  "path": "listen/louis-armstrong-heebie-jeebies/index.html",
+  "bytes": 7663
+ },
+ {
+  "path": "listen/louis-armstrong-what-a-wonderful-world/index.html",
+  "bytes": 7682
+ },
+ {
+  "path": "listen/luther-vandross-never-too-much/index.html",
+  "bytes": 7903
+ },
+ {
+  "path": "listen/madonna-hung-up/index.html",
+  "bytes": 7842
+ },
+ {
+  "path": "listen/madonna-like-a-prayer/index.html",
+  "bytes": 7872
+ },
+ {
+  "path": "listen/mahalia-jackson-move-on-up-a-little-higher/index.html",
+  "bytes": 7392
+ },
+ {
+  "path": "listen/mariah-carey-vision-of-love/index.html",
+  "bytes": 7634
+ },
+ {
+  "path": "listen/marvin-gaye-what-s-going-on/index.html",
+  "bytes": 7653
+ },
+ {
+  "path": "listen/mary-j-blige-family-affair/index.html",
+  "bytes": 7634
+ },
+ {
+  "path": "listen/melle-mel-grandmaster-flash-and-the-furious-five-the-message/index.html",
+  "bytes": 7408
+ },
+ {
+  "path": "listen/michael-buble-feeling-good/index.html",
+  "bytes": 7633
+ },
+ {
+  "path": "listen/michael-jackson-billie-jean/index.html",
+  "bytes": 7628
+ },
+ {
+  "path": "listen/mick-jagger-i-can-t-get-no-satisfaction/index.html",
+  "bytes": 7728
+ },
+ {
+  "path": "listen/miley-cyrus-flowers/index.html",
+  "bytes": 7601
+ },
+ {
+  "path": "listen/missy-elliott-work-it/index.html",
+  "bytes": 7332
+ },
+ {
+  "path": "listen/morten-harket-a-ha-take-on-me/index.html",
+  "bytes": 7623
+ },
+ {
+  "path": "listen/motoki-ohmori-mrs-green-apple-song-135/index.html",
+  "bytes": 7746
+ },
+ {
+  "path": "listen/muddy-waters-hoochie-coochie-man/index.html",
+  "bytes": 7661
+ },
+ {
+  "path": "listen/nat-king-cole-unforgettable/index.html",
+  "bytes": 7889
+ },
+ {
+  "path": "listen/neil-young-heart-of-gold/index.html",
+  "bytes": 7628
+ },
+ {
+  "path": "listen/newjeans-hype-boy/index.html",
+  "bytes": 7597
+ },
+ {
+  "path": "listen/nina-simone-feeling-good/index.html",
+  "bytes": 7620
+ },
+ {
+  "path": "listen/nusrat-fateh-ali-khan-mustt-mustt/index.html",
+  "bytes": 7651
+ },
+ {
+  "path": "listen/otis-redding-sittin-on-the-dock-of-the-bay/index.html",
+  "bytes": 7737
+ },
+ {
+  "path": "listen/p-nk-just-give-me-a-reason/index.html",
+  "bytes": 7664
+ },
+ {
+  "path": "listen/patsy-cline-crazy/index.html",
+  "bytes": 7588
+ },
+ {
+  "path": "listen/paul-mccartney-yesterday/index.html",
+  "bytes": 7614
+ },
+ {
+  "path": "listen/peggy-lee-fever/index.html",
+  "bytes": 7840
+ },
+ {
+  "path": "listen/prince-purple-rain/index.html",
+  "bytes": 7863
+ },
+ {
+  "path": "listen/psy-gangnam-style/index.html",
+  "bytes": 7605
+ },
+ {
+  "path": "listen/queen-latifah-u-n-i-t-y/index.html",
+  "bytes": 7618
+ },
+ {
+  "path": "listen/ralf-hutter-kraftwerk-autobahn/index.html",
+  "bytes": 7628
+ },
+ {
+  "path": "listen/ralf-hutter-kraftwerk-trans-europe-express/index.html",
+  "bytes": 7417
+ },
+ {
+  "path": "listen/ray-charles-what-d-i-say/index.html",
+  "bytes": 7323
+ },
+ {
+  "path": "listen/rihanna-umbrella/index.html",
+  "bytes": 7610
+ },
+ {
+  "path": "listen/robert-johnson-cross-road-blues/index.html",
+  "bytes": 7910
+ },
+ {
+  "path": "listen/robert-plant-stairway-to-heaven/index.html",
+  "bytes": 7654
+ },
+ {
+  "path": "listen/rod-stewart-maggie-may/index.html",
+  "bytes": 7616
+ },
+ {
+  "path": "listen/roy-orbison-oh-pretty-woman/index.html",
+  "bytes": 7643
+ },
+ {
+  "path": "listen/s-e-s-dreams-come-true/index.html",
+  "bytes": 7631
+ },
+ {
+  "path": "listen/sade-adu-smooth-operator/index.html",
+  "bytes": 7883
+ },
+ {
+  "path": "listen/sam-cooke-a-change-is-gonna-come/index.html",
+  "bytes": 7927
+ },
+ {
+  "path": "listen/sarah-vaughan-tenderly/index.html",
+  "bytes": 7864
+ },
+ {
+  "path": "listen/satoru-iguchi-king-gnu-song-143/index.html",
+  "bytes": 7653
+ },
+ {
+  "path": "listen/satoshi-fujiwara-official-dism-pretender/index.html",
+  "bytes": 7379
+ },
+ {
+  "path": "listen/seo-taiji-and-boys-i-know/index.html",
+  "bytes": 7507
+ },
+ {
+  "path": "listen/shakira-hips-don-t-lie/index.html",
+  "bytes": 7358
+ },
+ {
+  "path": "listen/shania-twain-man-i-feel-like-a-woman/index.html",
+  "bytes": 7689
+ },
+ {
+  "path": "listen/sheena-ringo-song-144/index.html",
+  "bytes": 7662
+ },
+ {
+  "path": "listen/sia-chandelier/index.html",
+  "bytes": 7590
+ },
+ {
+  "path": "listen/smokey-robinson-the-tracks-of-my-tears/index.html",
+  "bytes": 7707
+ },
+ {
+  "path": "listen/snoop-dogg-gin-and-juice/index.html",
+  "bytes": 7626
+ },
+ {
+  "path": "listen/steven-tyler-aerosmith-dream-on/index.html",
+  "bytes": 7630
+ },
+ {
+  "path": "listen/stevie-nicks-fleetwood-mac-dreams/index.html",
+  "bytes": 7630
+ },
+ {
+  "path": "listen/stevie-wonder-superstition/index.html",
+  "bytes": 7889
+ },
+ {
+  "path": "listen/taka-one-ok-rock-wherever-you-are/index.html",
+  "bytes": 7660
+ },
+ {
+  "path": "listen/taylor-swift-all-too-well/index.html",
+  "bytes": 7626
+ },
+ {
+  "path": "listen/taylor-swift-shake-it-off/index.html",
+  "bytes": 7886
+ },
+ {
+  "path": "listen/the-notorious-b-i-g-juicy/index.html",
+  "bytes": 7613
+ },
+ {
+  "path": "listen/the-weeknd-blinding-lights/index.html",
+  "bytes": 7638
+ },
+ {
+  "path": "listen/tina-turner-what-s-love-got-to-do-with-it/index.html",
+  "bytes": 7721
+ },
+ {
+  "path": "listen/tony-bennett-i-left-my-heart-in-san-francisco/index.html",
+  "bytes": 7981
+ },
+ {
+  "path": "listen/tupac-shakur-2pac-california-love/index.html",
+  "bytes": 7674
+ },
+ {
+  "path": "listen/tupac-shakur-2pac-dear-mama/index.html",
+  "bytes": 7617
+ },
+ {
+  "path": "listen/tvxq-mirotic/index.html",
+  "bytes": 7665
+ },
+ {
+  "path": "listen/twice-cheer-up/index.html",
+  "bytes": 7588
+ },
+ {
+  "path": "listen/van-morrison-brown-eyed-girl/index.html",
+  "bytes": 7642
+ },
+ {
+  "path": "listen/vaundy-song-152/index.html",
+  "bytes": 7654
+ },
+ {
+  "path": "listen/whitney-houston-i-will-always-love-you/index.html",
+  "bytes": 7943
+ },
+ {
+  "path": "listen/willie-nelson-on-the-road-again/index.html",
+  "bytes": 7652
+ },
+ {
+  "path": "listen/woody-guthrie-this-land-is-your-land/index.html",
+  "bytes": 7679
+ },
+ {
+  "path": "listen/yojiro-noda-radwimps-song-147/index.html",
+  "bytes": 7431
+ },
+ {
+  "path": "manifest-b.webmanifest",
+  "bytes": 574
+ },
+ {
+  "path": "manifest-c.webmanifest",
+  "bytes": 574
+ },
+ {
+  "path": "manifest.webmanifest",
+  "bytes": 578
+ },
+ {
+  "path": "manner/app.js",
+  "bytes": 50167
+ },
+ {
+  "path": "manner/apple-touch-icon-b.png",
+  "bytes": 19880
+ },
+ {
+  "path": "manner/apple-touch-icon-c.png",
+  "bytes": 20980
+ },
+ {
+  "path": "manner/data-contrast.json",
+  "bytes": 238569
+ },
+ {
+  "path": "manner/data-country-deepdive.json",
+  "bytes": 491971
+ },
+ {
+  "path": "manner/data-scene-index.json",
+  "bytes": 89910
+ },
+ {
+  "path": "manner/data.js",
+  "bytes": 6157527
+ },
+ {
+  "path": "manner/elements-addon.css",
+  "bytes": 853
+ },
+ {
+  "path": "manner/elements-addon.js",
+  "bytes": 15954
+ },
+ {
+  "path": "manner/flipside-manner.js",
+  "bytes": 47251
+ },
+ {
+  "path": "manner/icon-192-b.png",
+  "bytes": 20463
+ },
+ {
+  "path": "manner/icon-192-c.png",
+  "bytes": 21764
+ },
+ {
+  "path": "manner/icon-512-b.png",
+  "bytes": 65330
+ },
+ {
+  "path": "manner/icon-512-c.png",
+  "bytes": 91102
+ },
+ {
+  "path": "manner/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "manner/index.html",
+  "bytes": 137170
+ },
+ {
+  "path": "manner/manifest-b.webmanifest",
+  "bytes": 420
+ },
+ {
+  "path": "manner/manifest-c.webmanifest",
+  "bytes": 420
+ },
+ {
+  "path": "manner/manifest.webmanifest",
+  "bytes": 316
+ },
+ {
+  "path": "manner/manner-dual.js",
+  "bytes": 6488
+ },
+ {
+  "path": "manner/study.css",
+  "bytes": 6887
+ },
+ {
+  "path": "manner/study.js",
+  "bytes": 21174
+ },
+ {
+  "path": "math/data-core.js",
+  "bytes": 30234
+ },
+ {
+  "path": "math/data-detail.js",
+  "bytes": 199899
+ },
+ {
+  "path": "math/data-study.js",
+  "bytes": 13593
+ },
+ {
+  "path": "math/index.html",
+  "bytes": 32450
+ },
+ {
+  "path": "medicine-guide/adoption.css",
+  "bytes": 4010
+ },
+ {
+  "path": "medicine-guide/adoption.js",
+  "bytes": 6350
+ },
+ {
+  "path": "medicine-guide/apple-touch-icon-b.png",
+  "bytes": 13462
+ },
+ {
+  "path": "medicine-guide/apple-touch-icon-c.png",
+  "bytes": 13896
+ },
+ {
+  "path": "medicine-guide/core-data.js",
+  "bytes": 1494901
+ },
+ {
+  "path": "medicine-guide/core-lazy.js",
+  "bytes": 2016194
+ },
+ {
+  "path": "medicine-guide/detail3d.js",
+  "bytes": 45852
+ },
+ {
+  "path": "medicine-guide/discovery-stories.json",
+  "bytes": 80478
+ },
+ {
+  "path": "medicine-guide/dosage-forms.json",
+  "bytes": 68884
+ },
+ {
+  "path": "medicine-guide/elements-addon.css",
+  "bytes": 167
+ },
+ {
+  "path": "medicine-guide/elements-addon.js",
+  "bytes": 14526
+ },
+ {
+  "path": "medicine-guide/emergency.html",
+  "bytes": 23841
+ },
+ {
+  "path": "medicine-guide/famous-src.js",
+  "bytes": 983198
+ },
+ {
+  "path": "medicine-guide/flipside-data.js",
+  "bytes": 1117313
+ },
+ {
+  "path": "medicine-guide/flipside.js",
+  "bytes": 4841
+ },
+ {
+  "path": "medicine-guide/gap-data.js",
+  "bytes": 11630
+ },
+ {
+  "path": "medicine-guide/gapview.js",
+  "bytes": 24485
+ },
+ {
+  "path": "medicine-guide/generic-price-jp.json",
+  "bytes": 82073
+ },
+ {
+  "path": "medicine-guide/guide.js",
+  "bytes": 825524
+ },
+ {
+  "path": "medicine-guide/icon-192-b.png",
+  "bytes": 14311
+ },
+ {
+  "path": "medicine-guide/icon-192-c.png",
+  "bytes": 14931
+ },
+ {
+  "path": "medicine-guide/icon-512-b.png",
+  "bytes": 38121
+ },
+ {
+  "path": "medicine-guide/icon-512-c.png",
+  "bytes": 42659
+ },
+ {
+  "path": "medicine-guide/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "medicine-guide/index.html",
+  "bytes": 263840
+ },
+ {
+  "path": "medicine-guide/ing.js",
+  "bytes": 2596020
+ },
+ {
+  "path": "medicine-guide/lasa-alerts.json",
+  "bytes": 2023
+ },
+ {
+  "path": "medicine-guide/lawlens.js",
+  "bytes": 134402
+ },
+ {
+  "path": "medicine-guide/lens.js",
+  "bytes": 1638947
+ },
+ {
+  "path": "medicine-guide/manifest-b.webmanifest",
+  "bytes": 600
+ },
+ {
+  "path": "medicine-guide/manifest-c.webmanifest",
+  "bytes": 600
+ },
+ {
+  "path": "medicine-guide/manifest.webmanifest",
+  "bytes": 594
+ },
+ {
+  "path": "medicine-guide/map3d-data.js",
+  "bytes": 1409866
+ },
+ {
+  "path": "medicine-guide/map3d-ids.js",
+  "bytes": 4410
+ },
+ {
+  "path": "medicine-guide/map3d.css",
+  "bytes": 23964
+ },
+ {
+  "path": "medicine-guide/map3d.js",
+  "bytes": 132728
+ },
+ {
+  "path": "medicine-guide/mechcards.js",
+  "bytes": 34637
+ },
+ {
+  "path": "medicine-guide/medicine-dual.js",
+  "bytes": 6734
+ },
+ {
+  "path": "medicine-guide/pkgimg.js",
+  "bytes": 1002109
+ },
+ {
+  "path": "medicine-guide/qbank-i18n.js",
+  "bytes": 286487
+ },
+ {
+  "path": "medicine-guide/supp.js",
+  "bytes": 644451
+ },
+ {
+  "path": "medicine-guide/suppimg.js",
+  "bytes": 72831
+ },
+ {
+  "path": "medicine-guide/three-r128.min.js",
+  "bytes": 603562
+ },
+ {
+  "path": "medicine-guide/version.json",
+  "bytes": 29
+ },
+ {
+  "path": "medicine-guide/xstr.js",
+  "bytes": 3937069
+ },
+ {
+  "path": "medicine-guide/xtr.js",
+  "bytes": 3708396
+ },
+ {
+  "path": "news/index.html",
+  "bytes": 16622
+ },
+ {
+  "path": "now.json",
+  "bytes": 10627
+ },
+ {
+  "path": "offline/index.html",
+  "bytes": 32600
+ },
+ {
+  "path": "papers/apple-touch-icon-b.png",
+  "bytes": 18046
+ },
+ {
+  "path": "papers/apple-touch-icon-c.png",
+  "bytes": 21844
+ },
+ {
+  "path": "papers/icon-192-b.png",
+  "bytes": 17531
+ },
+ {
+  "path": "papers/icon-192-c.png",
+  "bytes": 22101
+ },
+ {
+  "path": "papers/icon-512-b.png",
+  "bytes": 60398
+ },
+ {
+  "path": "papers/icon-512-c.png",
+  "bytes": 82492
+ },
+ {
+  "path": "papers/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "papers/index.html",
+  "bytes": 257869
+ },
+ {
+  "path": "papers/ja-titles.json",
+  "bytes": 16930
+ },
+ {
+  "path": "papers/manifest-b.webmanifest",
+  "bytes": 577
+ },
+ {
+  "path": "papers/manifest-c.webmanifest",
+  "bytes": 577
+ },
+ {
+  "path": "papers/manifest.webmanifest",
+  "bytes": 572
+ },
+ {
+  "path": "papers/papers-data-de.js",
+  "bytes": 1035597
+ },
+ {
+  "path": "papers/papers-data-en.js",
+  "bytes": 906290
+ },
+ {
+  "path": "papers/papers-data-es.js",
+  "bytes": 1005303
+ },
+ {
+  "path": "papers/papers-data-fr.js",
+  "bytes": 1064016
+ },
+ {
+  "path": "papers/papers-data-it.js",
+  "bytes": 961563
+ },
+ {
+  "path": "papers/papers-data-ko.js",
+  "bytes": 948859
+ },
+ {
+  "path": "papers/papers-data-pt.js",
+  "bytes": 973763
+ },
+ {
+  "path": "papers/papers-data-zh.js",
+  "bytes": 755639
+ },
+ {
+  "path": "papers/papers-data-zht.js",
+  "bytes": 753591
+ },
+ {
+  "path": "papers/papers-data.js",
+  "bytes": 141100
+ },
+ {
+  "path": "papers/papers-details-2.js",
+  "bytes": 693006
+ },
+ {
+  "path": "papers/papers-details.js",
+  "bytes": 709233
+ },
+ {
+  "path": "papers/papers-dual.js",
+  "bytes": 7011
+ },
+ {
+  "path": "papers/papers-enrich-data.js",
+  "bytes": 1383605
+ },
+ {
+  "path": "papers/papers-enrich.css",
+  "bytes": 6078
+ },
+ {
+  "path": "papers/papers-enrich.js",
+  "bytes": 24863
+ },
+ {
+  "path": "papers/papers-lens.js",
+  "bytes": 95140
+ },
+ {
+  "path": "papers/papers-lens2.js",
+  "bytes": 51013
+ },
+ {
+  "path": "papers/papers-mow-data.js",
+  "bytes": 376674
+ },
+ {
+  "path": "papers/papers-mow-details.js",
+  "bytes": 1034054
+ },
+ {
+  "path": "papers/papers-mow.css",
+  "bytes": 4107
+ },
+ {
+  "path": "papers/papers-mow.js",
+  "bytes": 10210
+ },
+ {
+  "path": "papers/papers-review.js",
+  "bytes": 50490
+ },
+ {
+  "path": "papers/unknowns.json",
+  "bytes": 44549
+ },
+ {
+  "path": "passages-data.js",
+  "bytes": 9623
+ },
+ {
+  "path": "photo-coach/apple-touch-icon-b.png",
+  "bytes": 21132
+ },
+ {
+  "path": "photo-coach/apple-touch-icon-c.png",
+  "bytes": 27419
+ },
+ {
+  "path": "photo-coach/before-after.json",
+  "bytes": 3736
+ },
+ {
+  "path": "photo-coach/elements-addon.css",
+  "bytes": 323
+ },
+ {
+  "path": "photo-coach/elements-addon.js",
+  "bytes": 7082
+ },
+ {
+  "path": "photo-coach/icon-192-b.png",
+  "bytes": 21051
+ },
+ {
+  "path": "photo-coach/icon-192-c.png",
+  "bytes": 30403
+ },
+ {
+  "path": "photo-coach/icon-512-b.png",
+  "bytes": 62974
+ },
+ {
+  "path": "photo-coach/icon-512-c.png",
+  "bytes": 102496
+ },
+ {
+  "path": "photo-coach/icon-picker.js",
+  "bytes": 32063
+ },
+ {
+  "path": "photo-coach/index.html",
+  "bytes": 1988172
+ },
+ {
+  "path": "photo-coach/manifest-b.webmanifest",
+  "bytes": 596
+ },
+ {
+  "path": "photo-coach/manifest-c.webmanifest",
+  "bytes": 596
+ },
+ {
+  "path": "photo-coach/manifest.webmanifest",
+  "bytes": 591
+ },
+ {
+  "path": "photo-coach/photo-coach-dual.js",
+  "bytes": 6648
+ },
+ {
+  "path": "photo-wall/apple-touch-icon-b.png",
+  "bytes": 17573
+ },
+ {
+  "path": "photo-wall/apple-touch-icon-c.png",
+  "bytes": 19979
+ },
+ {
+  "path": "photo-wall/elements-addon.css",
+  "bytes": 501
+ },
+ {
+  "path": "photo-wall/elements-addon.js",
+  "bytes": 20163
+ },
+ {
+  "path": "photo-wall/entrance-depth.js",
+  "bytes": 8130
+ },
+ {
+  "path": "photo-wall/exif-data.json",
+  "bytes": 107995
+ },
+ {
+  "path": "photo-wall/glass.js",
+  "bytes": 12509
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-de.js",
+  "bytes": 53399
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-en.js",
+  "bytes": 48045
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-es.js",
+  "bytes": 53346
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-fr.js",
+  "bytes": 54687
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-it.js",
+  "bytes": 53319
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-ko.js",
+  "bytes": 54645
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-pt.js",
+  "bytes": 52467
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-zh.js",
+  "bytes": 48128
+ },
+ {
+  "path": "photo-wall/i18n/pw-i18n-zht.js",
+  "bytes": 48129
+ },
+ {
+  "path": "photo-wall/icon-192-b.png",
+  "bytes": 17358
+ },
+ {
+  "path": "photo-wall/icon-192-c.png",
+  "bytes": 20800
+ },
+ {
+  "path": "photo-wall/icon-512-b.png",
+  "bytes": 55321
+ },
+ {
+  "path": "photo-wall/icon-512-c.png",
+  "bytes": 78503
+ },
+ {
+  "path": "photo-wall/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "photo-wall/index.html",
+  "bytes": 442380
+ },
+ {
+  "path": "photo-wall/location-groups.json",
+  "bytes": 2824
+ },
+ {
+  "path": "photo-wall/manifest-b.webmanifest",
+  "bytes": 570
+ },
+ {
+  "path": "photo-wall/manifest-c.webmanifest",
+  "bytes": 570
+ },
+ {
+  "path": "photo-wall/manifest.js",
+  "bytes": 29835
+ },
+ {
+  "path": "photo-wall/manifest.webmanifest",
+  "bytes": 565
+ },
+ {
+  "path": "photo-wall/nph1.js",
+  "bytes": 5052
+ },
+ {
+  "path": "photo-wall/photo-exhibit.js",
+  "bytes": 191538
+ },
+ {
+  "path": "photo-wall/photo-lens.js",
+  "bytes": 78169
+ },
+ {
+  "path": "photo-wall/photo-lens2.js",
+  "bytes": 567614
+ },
+ {
+  "path": "photo-wall/photo-review-data.js",
+  "bytes": 45916
+ },
+ {
+  "path": "photo-wall/photo-review.js",
+  "bytes": 17006
+ },
+ {
+  "path": "photo-wall/photo-wall-dual.js",
+  "bytes": 9010
+ },
+ {
+  "path": "photo-wall/reproduction-notes.json",
+  "bytes": 50470
+ },
+ {
+  "path": "photo-wall/three.min.js",
+  "bytes": 607784
+ },
+ {
+  "path": "portal-bgm/jackets/jacket-1-chiptune.webp",
+  "bytes": 53532
+ },
+ {
+  "path": "portal-bgm/jackets/jacket-2-funk.webp",
+  "bytes": 73078
+ },
+ {
+  "path": "portal-bgm/jackets/jacket-3-ambient.webp",
+  "bytes": 26234
+ },
+ {
+  "path": "portal-bgm/jackets/jacket-4-bossa.webp",
+  "bytes": 47474
+ },
+ {
+  "path": "portal-bgm/jackets/jacket-5-orchestral.webp",
+  "bytes": 67870
+ },
+ {
+  "path": "portal-bgm/track1-chiptune.mp3",
+  "bytes": 2329779
+ },
+ {
+  "path": "portal-bgm/track2-funk.mp3",
+  "bytes": 2459342
+ },
+ {
+  "path": "portal-bgm/track3-ambient.mp3",
+  "bytes": 2306372
+ },
+ {
+  "path": "portal-bgm/track4-bossa.mp3",
+  "bytes": 4610161
+ },
+ {
+  "path": "portal-bgm/track5-orchestral.mp3",
+  "bytes": 2254548
+ },
+ {
+  "path": "portal-card-back.jpg",
+  "bytes": 743985
+ },
+ {
+  "path": "portal-card-back.webp",
+  "bytes": 152384
+ },
+ {
+  "path": "portal-card-front.jpg",
+  "bytes": 444578
+ },
+ {
+  "path": "portal-card-front.webp",
+  "bytes": 71682
+ },
+ {
+  "path": "portal-digest.js",
+  "bytes": 94673
+ },
+ {
+  "path": "portal-index-ext.js",
+  "bytes": 234939
+ },
+ {
+  "path": "portal-index.js",
+  "bytes": 12157285
+ },
+ {
+  "path": "portal-lg-map.png",
+  "bytes": 10924
+ },
+ {
+  "path": "portal-motions.js",
+  "bytes": 169590
+ },
+ {
+  "path": "portal-views-day.de.js",
+  "bytes": 95596
+ },
+ {
+  "path": "portal-views-day.en.js",
+  "bytes": 144312
+ },
+ {
+  "path": "portal-views-day.es.js",
+  "bytes": 94161
+ },
+ {
+  "path": "portal-views-day.fr.js",
+  "bytes": 95913
+ },
+ {
+  "path": "portal-views-day.it.js",
+  "bytes": 92807
+ },
+ {
+  "path": "portal-views-day.ja.js",
+  "bytes": 177668
+ },
+ {
+  "path": "portal-views-day.ko.js",
+  "bytes": 112238
+ },
+ {
+  "path": "portal-views-day.pt.js",
+  "bytes": 89773
+ },
+ {
+  "path": "portal-views-day.zh.js",
+  "bytes": 99498
+ },
+ {
+  "path": "portal-views-day.zht.js",
+  "bytes": 98273
+ },
+ {
+  "path": "portal-views.de.js",
+  "bytes": 5659220
+ },
+ {
+  "path": "portal-views.en.js",
+  "bytes": 6093475
+ },
+ {
+  "path": "portal-views.es.js",
+  "bytes": 5431773
+ },
+ {
+  "path": "portal-views.fr.js",
+  "bytes": 5576282
+ },
+ {
+  "path": "portal-views.it.js",
+  "bytes": 5462845
+ },
+ {
+  "path": "portal-views.ja.js",
+  "bytes": 8410117
+ },
+ {
+  "path": "portal-views.js",
+  "bytes": 984265
+ },
+ {
+  "path": "portal-views.ko.js",
+  "bytes": 6478183
+ },
+ {
+  "path": "portal-views.pt.js",
+  "bytes": 5317534
+ },
+ {
+  "path": "portal-views.zh.js",
+  "bytes": 5847824
+ },
+ {
+  "path": "portal-views.zht.js",
+  "bytes": 5756151
+ },
+ {
+  "path": "random/index.html",
+  "bytes": 15824
+ },
+ {
+  "path": "search/index.html",
+  "bytes": 19922
+ },
+ {
+  "path": "search/search-index-1.js",
+  "bytes": 1658778
+ },
+ {
+  "path": "search/search-index-2.js",
+  "bytes": 2611439
+ },
+ {
+  "path": "shared/app-install.js",
+  "bytes": 27252
+ },
+ {
+  "path": "shared/artfit.js",
+  "bytes": 3461
+ },
+ {
+  "path": "shared/door-gate.js",
+  "bytes": 53988
+ },
+ {
+  "path": "shared/earth-canonical.js",
+  "bytes": 12595
+ },
+ {
+  "path": "shared/fullscreen-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "shared/landing.js",
+  "bytes": 30325
+ },
+ {
+  "path": "shared/poster-sort.js",
+  "bytes": 9794
+ },
+ {
+  "path": "shared/poster-viewer.js",
+  "bytes": 16384
+ },
+ {
+  "path": "shared/relations-data.js",
+  "bytes": 197043
+ },
+ {
+  "path": "shared/three.min.js",
+  "bytes": 607784
+ },
+ {
+  "path": "shortcuts/index.html",
+  "bytes": 152274
+ },
+ {
+  "path": "signs/apple-touch-icon-b.png",
+  "bytes": 17506
+ },
+ {
+  "path": "signs/apple-touch-icon-c.png",
+  "bytes": 18685
+ },
+ {
+  "path": "signs/data-conversations.json",
+  "bytes": 8117
+ },
+ {
+  "path": "signs/data-fingerspelling.json",
+  "bytes": 8381
+ },
+ {
+  "path": "signs/data-similar-signs.json",
+  "bytes": 38120
+ },
+ {
+  "path": "signs/elements-addon.css",
+  "bytes": 2473
+ },
+ {
+  "path": "signs/elements-addon.js",
+  "bytes": 19575
+ },
+ {
+  "path": "signs/figs/000.svg",
+  "bytes": 9435
+ },
+ {
+  "path": "signs/figs/001.svg",
+  "bytes": 5959
+ },
+ {
+  "path": "signs/figs/002.svg",
+  "bytes": 9580
+ },
+ {
+  "path": "signs/figs/003.svg",
+  "bytes": 5662
+ },
+ {
+  "path": "signs/figs/004.svg",
+  "bytes": 2978
+ },
+ {
+  "path": "signs/figs/005.svg",
+  "bytes": 9571
+ },
+ {
+  "path": "signs/figs/006.svg",
+  "bytes": 14296
+ },
+ {
+  "path": "signs/figs/007.svg",
+  "bytes": 9434
+ },
+ {
+  "path": "signs/figs/008.svg",
+  "bytes": 14297
+ },
+ {
+  "path": "signs/figs/009.svg",
+  "bytes": 5626
+ },
+ {
+  "path": "signs/figs/010.svg",
+  "bytes": 9472
+ },
+ {
+  "path": "signs/figs/011.svg",
+  "bytes": 17892
+ },
+ {
+  "path": "signs/figs/012.svg",
+  "bytes": 4898
+ },
+ {
+  "path": "signs/figs/013.svg",
+  "bytes": 14228
+ },
+ {
+  "path": "signs/figs/014.svg",
+  "bytes": 5907
+ },
+ {
+  "path": "signs/figs/015.svg",
+  "bytes": 17917
+ },
+ {
+  "path": "signs/figs/016.svg",
+  "bytes": 9533
+ },
+ {
+  "path": "signs/figs/017.svg",
+  "bytes": 17937
+ },
+ {
+  "path": "signs/figs/018.svg",
+  "bytes": 6329
+ },
+ {
+  "path": "signs/figs/019.svg",
+  "bytes": 18247
+ },
+ {
+  "path": "signs/figs/020.svg",
+  "bytes": 5735
+ },
+ {
+  "path": "signs/figs/021.svg",
+  "bytes": 5734
+ },
+ {
+  "path": "signs/figs/022.svg",
+  "bytes": 17969
+ },
+ {
+  "path": "signs/figs/023.svg",
+  "bytes": 5628
+ },
+ {
+  "path": "signs/figs/024.svg",
+  "bytes": 5899
+ },
+ {
+  "path": "signs/figs/025.svg",
+  "bytes": 5803
+ },
+ {
+  "path": "signs/figs/026.svg",
+  "bytes": 10531
+ },
+ {
+  "path": "signs/figs/027.svg",
+  "bytes": 10541
+ },
+ {
+  "path": "signs/figs/028.svg",
+  "bytes": 9202
+ },
+ {
+  "path": "signs/figs/029.svg",
+  "bytes": 11285
+ },
+ {
+  "path": "signs/figs/030.svg",
+  "bytes": 5781
+ },
+ {
+  "path": "signs/figs/031.svg",
+  "bytes": 5727
+ },
+ {
+  "path": "signs/figs/032.svg",
+  "bytes": 8391
+ },
+ {
+  "path": "signs/figs/033.svg",
+  "bytes": 14212
+ },
+ {
+  "path": "signs/figs/034.svg",
+  "bytes": 11052
+ },
+ {
+  "path": "signs/figs/035.svg",
+  "bytes": 3788
+ },
+ {
+  "path": "signs/figs/036.svg",
+  "bytes": 5751
+ },
+ {
+  "path": "signs/figs/037.svg",
+  "bytes": 3700
+ },
+ {
+  "path": "signs/figs/038.svg",
+  "bytes": 9546
+ },
+ {
+  "path": "signs/figs/039.svg",
+  "bytes": 13711
+ },
+ {
+  "path": "signs/figs/040.svg",
+  "bytes": 9339
+ },
+ {
+  "path": "signs/figs/041.svg",
+  "bytes": 14428
+ },
+ {
+  "path": "signs/figs/042.svg",
+  "bytes": 5145
+ },
+ {
+  "path": "signs/figs/043.svg",
+  "bytes": 8422
+ },
+ {
+  "path": "signs/figs/044.svg",
+  "bytes": 11216
+ },
+ {
+  "path": "signs/figs/045.svg",
+  "bytes": 6561
+ },
+ {
+  "path": "signs/figs/046.svg",
+  "bytes": 6454
+ },
+ {
+  "path": "signs/figs/047.svg",
+  "bytes": 14249
+ },
+ {
+  "path": "signs/figs/048.svg",
+  "bytes": 10802
+ },
+ {
+  "path": "signs/figs/049.svg",
+  "bytes": 10871
+ },
+ {
+  "path": "signs/figs/050.svg",
+  "bytes": 10779
+ },
+ {
+  "path": "signs/figs/051.svg",
+  "bytes": 14215
+ },
+ {
+  "path": "signs/figs/052.svg",
+  "bytes": 9339
+ },
+ {
+  "path": "signs/figs/053.svg",
+  "bytes": 9424
+ },
+ {
+  "path": "signs/figs/054.svg",
+  "bytes": 9432
+ },
+ {
+  "path": "signs/figs/055.svg",
+  "bytes": 10488
+ },
+ {
+  "path": "signs/figs/056.svg",
+  "bytes": 10510
+ },
+ {
+  "path": "signs/figs/057.svg",
+  "bytes": 10506
+ },
+ {
+  "path": "signs/figs/058.svg",
+  "bytes": 9581
+ },
+ {
+  "path": "signs/figs/059.svg",
+  "bytes": 9581
+ },
+ {
+  "path": "signs/figs/060.svg",
+  "bytes": 3154
+ },
+ {
+  "path": "signs/figs/061.svg",
+  "bytes": 3791
+ },
+ {
+  "path": "signs/figs/062.svg",
+  "bytes": 6001
+ },
+ {
+  "path": "signs/figs/063.svg",
+  "bytes": 9663
+ },
+ {
+  "path": "signs/figs/064.svg",
+  "bytes": 17913
+ },
+ {
+  "path": "signs/figs/065.svg",
+  "bytes": 2809
+ },
+ {
+  "path": "signs/figs/066.svg",
+  "bytes": 8600
+ },
+ {
+  "path": "signs/figs/067.svg",
+  "bytes": 7950
+ },
+ {
+  "path": "signs/figs/068.svg",
+  "bytes": 3169
+ },
+ {
+  "path": "signs/figs/069.svg",
+  "bytes": 5063
+ },
+ {
+  "path": "signs/figs/070.svg",
+  "bytes": 8387
+ },
+ {
+  "path": "signs/figs/071.svg",
+  "bytes": 11026
+ },
+ {
+  "path": "signs/figs/072.svg",
+  "bytes": 18159
+ },
+ {
+  "path": "signs/figs/073.svg",
+  "bytes": 10613
+ },
+ {
+  "path": "signs/figs/074.svg",
+  "bytes": 14226
+ },
+ {
+  "path": "signs/figs/075.svg",
+  "bytes": 6456
+ },
+ {
+  "path": "signs/figs/076.svg",
+  "bytes": 14233
+ },
+ {
+  "path": "signs/figs/077.svg",
+  "bytes": 6597
+ },
+ {
+  "path": "signs/figs/078.svg",
+  "bytes": 14273
+ },
+ {
+  "path": "signs/figs/079.svg",
+  "bytes": 4895
+ },
+ {
+  "path": "signs/figs/080.svg",
+  "bytes": 10259
+ },
+ {
+  "path": "signs/figs/081.svg",
+  "bytes": 10700
+ },
+ {
+  "path": "signs/figs/082.svg",
+  "bytes": 18162
+ },
+ {
+  "path": "signs/figs/083.svg",
+  "bytes": 18167
+ },
+ {
+  "path": "signs/figs/084.svg",
+  "bytes": 5949
+ },
+ {
+  "path": "signs/figs/085.svg",
+  "bytes": 4980
+ },
+ {
+  "path": "signs/figs/086.svg",
+  "bytes": 14306
+ },
+ {
+  "path": "signs/figs/087.svg",
+  "bytes": 18158
+ },
+ {
+  "path": "signs/figs/088.svg",
+  "bytes": 10511
+ },
+ {
+  "path": "signs/figs/089.svg",
+  "bytes": 8382
+ },
+ {
+  "path": "signs/figs/090.svg",
+  "bytes": 3671
+ },
+ {
+  "path": "signs/figs/091.svg",
+  "bytes": 6427
+ },
+ {
+  "path": "signs/figs/092.svg",
+  "bytes": 9231
+ },
+ {
+  "path": "signs/figs/093.svg",
+  "bytes": 19136
+ },
+ {
+  "path": "signs/figs/094.svg",
+  "bytes": 10646
+ },
+ {
+  "path": "signs/figs/095.svg",
+  "bytes": 10670
+ },
+ {
+  "path": "signs/figs/096.svg",
+  "bytes": 18610
+ },
+ {
+  "path": "signs/figs/097.svg",
+  "bytes": 4341
+ },
+ {
+  "path": "signs/figs/098.svg",
+  "bytes": 3670
+ },
+ {
+  "path": "signs/figs/099.svg",
+  "bytes": 27849
+ },
+ {
+  "path": "signs/figs/100.svg",
+  "bytes": 22482
+ },
+ {
+  "path": "signs/figs/101.svg",
+  "bytes": 7802
+ },
+ {
+  "path": "signs/figs/102.svg",
+  "bytes": 10882
+ },
+ {
+  "path": "signs/figs/103.svg",
+  "bytes": 9253
+ },
+ {
+  "path": "signs/figs/104.svg",
+  "bytes": 10776
+ },
+ {
+  "path": "signs/figs/105.svg",
+  "bytes": 10623
+ },
+ {
+  "path": "signs/figs/106.svg",
+  "bytes": 18283
+ },
+ {
+  "path": "signs/figs/107.svg",
+  "bytes": 5846
+ },
+ {
+  "path": "signs/figs/108.svg",
+  "bytes": 6075
+ },
+ {
+  "path": "signs/figs/109.svg",
+  "bytes": 9468
+ },
+ {
+  "path": "signs/figs/110.svg",
+  "bytes": 5680
+ },
+ {
+  "path": "signs/figs/111.svg",
+  "bytes": 18165
+ },
+ {
+  "path": "signs/figs/112.svg",
+  "bytes": 6507
+ },
+ {
+  "path": "signs/figs/113.svg",
+  "bytes": 10514
+ },
+ {
+  "path": "signs/figs/114.svg",
+  "bytes": 14317
+ },
+ {
+  "path": "signs/figs/115.svg",
+  "bytes": 8242
+ },
+ {
+  "path": "signs/figs/116.svg",
+  "bytes": 4354
+ },
+ {
+  "path": "signs/figs/117.svg",
+  "bytes": 4358
+ },
+ {
+  "path": "signs/figs/118.svg",
+  "bytes": 10502
+ },
+ {
+  "path": "signs/figs/119.svg",
+  "bytes": 10497
+ },
+ {
+  "path": "signs/figs/120.svg",
+  "bytes": 5051
+ },
+ {
+  "path": "signs/figs/121.svg",
+  "bytes": 6411
+ },
+ {
+  "path": "signs/figs/122.svg",
+  "bytes": 11287
+ },
+ {
+  "path": "signs/figs/123.svg",
+  "bytes": 5992
+ },
+ {
+  "path": "signs/figs/124.svg",
+  "bytes": 4894
+ },
+ {
+  "path": "signs/figs/125.svg",
+  "bytes": 18158
+ },
+ {
+  "path": "signs/figs/126.svg",
+  "bytes": 16069
+ },
+ {
+  "path": "signs/figs/127.svg",
+  "bytes": 14297
+ },
+ {
+  "path": "signs/figs/128.svg",
+  "bytes": 4338
+ },
+ {
+  "path": "signs/figs/129.svg",
+  "bytes": 17870
+ },
+ {
+  "path": "signs/figs/130.svg",
+  "bytes": 14302
+ },
+ {
+  "path": "signs/figs/131.svg",
+  "bytes": 9271
+ },
+ {
+  "path": "signs/figs/132.svg",
+  "bytes": 3801
+ },
+ {
+  "path": "signs/figs/133.svg",
+  "bytes": 18257
+ },
+ {
+  "path": "signs/figs/134.svg",
+  "bytes": 12311
+ },
+ {
+  "path": "signs/figs/135.svg",
+  "bytes": 14335
+ },
+ {
+  "path": "signs/figs/136.svg",
+  "bytes": 9478
+ },
+ {
+  "path": "signs/figs/137.svg",
+  "bytes": 9465
+ },
+ {
+  "path": "signs/figs/138.svg",
+  "bytes": 5883
+ },
+ {
+  "path": "signs/figs/139.svg",
+  "bytes": 11557
+ },
+ {
+  "path": "signs/figs/140.svg",
+  "bytes": 14296
+ },
+ {
+  "path": "signs/figs/141.svg",
+  "bytes": 11645
+ },
+ {
+  "path": "signs/figs/142.svg",
+  "bytes": 9622
+ },
+ {
+  "path": "signs/figs/143.svg",
+  "bytes": 6943
+ },
+ {
+  "path": "signs/figs/144.svg",
+  "bytes": 3118
+ },
+ {
+  "path": "signs/figs/145.svg",
+  "bytes": 14338
+ },
+ {
+  "path": "signs/figs/146.svg",
+  "bytes": 9585
+ },
+ {
+  "path": "signs/figs/147.svg",
+  "bytes": 14450
+ },
+ {
+  "path": "signs/figs/148.svg",
+  "bytes": 10702
+ },
+ {
+  "path": "signs/figs/149.svg",
+  "bytes": 14350
+ },
+ {
+  "path": "signs/figs/150.svg",
+  "bytes": 3118
+ },
+ {
+  "path": "signs/figs/151.svg",
+  "bytes": 9578
+ },
+ {
+  "path": "signs/figs/152.svg",
+  "bytes": 3000
+ },
+ {
+  "path": "signs/figs/153.svg",
+  "bytes": 9469
+ },
+ {
+  "path": "signs/figs/154.svg",
+  "bytes": 9491
+ },
+ {
+  "path": "signs/figs/155.svg",
+  "bytes": 9481
+ },
+ {
+  "path": "signs/figs/156.svg",
+  "bytes": 6156
+ },
+ {
+  "path": "signs/figs/157.svg",
+  "bytes": 14329
+ },
+ {
+  "path": "signs/figs/158.svg",
+  "bytes": 14629
+ },
+ {
+  "path": "signs/figs/159.svg",
+  "bytes": 9605
+ },
+ {
+  "path": "signs/figs/160.svg",
+  "bytes": 10931
+ },
+ {
+  "path": "signs/figs/161.svg",
+  "bytes": 10776
+ },
+ {
+  "path": "signs/figs/162.svg",
+  "bytes": 9231
+ },
+ {
+  "path": "signs/figs/163.svg",
+  "bytes": 10726
+ },
+ {
+  "path": "signs/figs/164.svg",
+  "bytes": 9488
+ },
+ {
+  "path": "signs/figs/165.svg",
+  "bytes": 10677
+ },
+ {
+  "path": "signs/figs/166.svg",
+  "bytes": 9235
+ },
+ {
+  "path": "signs/figs/167.svg",
+  "bytes": 9578
+ },
+ {
+  "path": "signs/figs/168.svg",
+  "bytes": 9479
+ },
+ {
+  "path": "signs/figs/169.svg",
+  "bytes": 9582
+ },
+ {
+  "path": "signs/figs/170.svg",
+  "bytes": 9483
+ },
+ {
+  "path": "signs/figs/171.svg",
+  "bytes": 9459
+ },
+ {
+  "path": "signs/figs/172.svg",
+  "bytes": 9459
+ },
+ {
+  "path": "signs/figs/173.svg",
+  "bytes": 5678
+ },
+ {
+  "path": "signs/figs/174.svg",
+  "bytes": 9577
+ },
+ {
+  "path": "signs/figs/175.svg",
+  "bytes": 19330
+ },
+ {
+  "path": "signs/figs/176.svg",
+  "bytes": 14331
+ },
+ {
+  "path": "signs/figs/177.svg",
+  "bytes": 9500
+ },
+ {
+  "path": "signs/figs/178.svg",
+  "bytes": 9472
+ },
+ {
+  "path": "signs/figs/179.svg",
+  "bytes": 9608
+ },
+ {
+  "path": "signs/figs/180.svg",
+  "bytes": 8344
+ },
+ {
+  "path": "signs/figs/181.svg",
+  "bytes": 12158
+ },
+ {
+  "path": "signs/figs/182.svg",
+  "bytes": 10743
+ },
+ {
+  "path": "signs/figs/183.svg",
+  "bytes": 14346
+ },
+ {
+  "path": "signs/figs/184.svg",
+  "bytes": 14361
+ },
+ {
+  "path": "signs/gesture-media.js",
+  "bytes": 1565
+ },
+ {
+  "path": "signs/icon-192-b.png",
+  "bytes": 16386
+ },
+ {
+  "path": "signs/icon-192-c.png",
+  "bytes": 16546
+ },
+ {
+  "path": "signs/icon-512-b.png",
+  "bytes": 56076
+ },
+ {
+  "path": "signs/icon-512-c.png",
+  "bytes": 59138
+ },
+ {
+  "path": "signs/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "signs/index.html",
+  "bytes": 2090524
+ },
+ {
+  "path": "signs/manifest-b.webmanifest",
+  "bytes": 578
+ },
+ {
+  "path": "signs/manifest-c.webmanifest",
+  "bytes": 578
+ },
+ {
+  "path": "signs/manifest.webmanifest",
+  "bytes": 573
+ },
+ {
+  "path": "signs/relay.html",
+  "bytes": 57347
+ },
+ {
+  "path": "signs/signs-dual.js",
+  "bytes": 9972
+ },
+ {
+  "path": "signs/signs-i18n-de.js",
+  "bytes": 50560
+ },
+ {
+  "path": "signs/signs-i18n-es.js",
+  "bytes": 49898
+ },
+ {
+  "path": "signs/signs-i18n-fr.js",
+  "bytes": 51240
+ },
+ {
+  "path": "signs/signs-i18n-it.js",
+  "bytes": 49132
+ },
+ {
+  "path": "signs/signs-i18n-ko.js",
+  "bytes": 49733
+ },
+ {
+  "path": "signs/signs-i18n-pt.js",
+  "bytes": 49352
+ },
+ {
+  "path": "signs/signs-i18n-zh.js",
+  "bytes": 41404
+ },
+ {
+  "path": "signs/signs-i18n-zht.js",
+  "bytes": 41540
+ },
+ {
+  "path": "sitemap/index.html",
+  "bytes": 48483
+ },
+ {
+  "path": "sound/app.js",
+  "bytes": 138188
+ },
+ {
+  "path": "sound/apple-touch-icon-b.png",
+  "bytes": 20999
+ },
+ {
+  "path": "sound/apple-touch-icon-c.png",
+  "bytes": 20373
+ },
+ {
+  "path": "sound/culture-addon.css",
+  "bytes": 2281
+ },
+ {
+  "path": "sound/culture-addon.js",
+  "bytes": 8036
+ },
+ {
+  "path": "sound/culture-data.js",
+  "bytes": 40348
+ },
+ {
+  "path": "sound/data-core.js",
+  "bytes": 277264
+ },
+ {
+  "path": "sound/data-de.js",
+  "bytes": 259157
+ },
+ {
+  "path": "sound/data-en.js",
+  "bytes": 234292
+ },
+ {
+  "path": "sound/data-es.js",
+  "bytes": 261435
+ },
+ {
+  "path": "sound/data-fr.js",
+  "bytes": 267872
+ },
+ {
+  "path": "sound/data-it.js",
+  "bytes": 255996
+ },
+ {
+  "path": "sound/data-ko.js",
+  "bytes": 237275
+ },
+ {
+  "path": "sound/data-lineage.js",
+  "bytes": 24332
+ },
+ {
+  "path": "sound/data-live-links.js",
+  "bytes": 24413
+ },
+ {
+  "path": "sound/data-media-use.js",
+  "bytes": 14051
+ },
+ {
+  "path": "sound/data-pt.js",
+  "bytes": 251599
+ },
+ {
+  "path": "sound/data-zh.js",
+  "bytes": 207486
+ },
+ {
+  "path": "sound/data-zht.js",
+  "bytes": 209510
+ },
+ {
+  "path": "sound/elements-addon.css",
+  "bytes": 944
+ },
+ {
+  "path": "sound/elements-addon.js",
+  "bytes": 13479
+ },
+ {
+  "path": "sound/fx-reveal.js",
+  "bytes": 7947
+ },
+ {
+  "path": "sound/fx.css",
+  "bytes": 2765
+ },
+ {
+  "path": "sound/fx.js",
+  "bytes": 12060
+ },
+ {
+  "path": "sound/icon-192-b.png",
+  "bytes": 21868
+ },
+ {
+  "path": "sound/icon-192-c.png",
+  "bytes": 21662
+ },
+ {
+  "path": "sound/icon-512-b.png",
+  "bytes": 72129
+ },
+ {
+  "path": "sound/icon-512-c.png",
+  "bytes": 89380
+ },
+ {
+  "path": "sound/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "sound/index.html",
+  "bytes": 146310
+ },
+ {
+  "path": "sound/listen-addon.js",
+  "bytes": 3222
+ },
+ {
+  "path": "sound/listen-data.js",
+  "bytes": 7688
+ },
+ {
+  "path": "sound/manifest-b.webmanifest",
+  "bytes": 391
+ },
+ {
+  "path": "sound/manifest-c.webmanifest",
+  "bytes": 391
+ },
+ {
+  "path": "sound/manifest.webmanifest",
+  "bytes": 287
+ },
+ {
+  "path": "sound/ns-open.mp3",
+  "bytes": 2573
+ },
+ {
+  "path": "sound/ns-open.webm",
+  "bytes": 2555
+ },
+ {
+  "path": "sound/ns-pop.mp3",
+  "bytes": 1321
+ },
+ {
+  "path": "sound/ns-pop.webm",
+  "bytes": 1306
+ },
+ {
+  "path": "sound/ns-tap.mp3",
+  "bytes": 1556
+ },
+ {
+  "path": "sound/ns-tap.webm",
+  "bytes": 1793
+ },
+ {
+  "path": "sound/ns.css",
+  "bytes": 1713
+ },
+ {
+  "path": "sound/ns.js",
+  "bytes": 8607
+ },
+ {
+  "path": "sound/songs-core.js",
+  "bytes": 131843
+ },
+ {
+  "path": "sound/songs-de.js",
+  "bytes": 124808
+ },
+ {
+  "path": "sound/songs-en.js",
+  "bytes": 113980
+ },
+ {
+  "path": "sound/songs-es.js",
+  "bytes": 125202
+ },
+ {
+  "path": "sound/songs-fr.js",
+  "bytes": 127566
+ },
+ {
+  "path": "sound/songs-it.js",
+  "bytes": 122360
+ },
+ {
+  "path": "sound/songs-ko.js",
+  "bytes": 111727
+ },
+ {
+  "path": "sound/songs-pt.js",
+  "bytes": 119969
+ },
+ {
+  "path": "sound/songs-zh.js",
+  "bytes": 101482
+ },
+ {
+  "path": "sound/songs-zht.js",
+  "bytes": 102490
+ },
+ {
+  "path": "sound/sound-dual.js",
+  "bytes": 10442
+ },
+ {
+  "path": "sound/study-data.js",
+  "bytes": 74091
+ },
+ {
+  "path": "stars/app.js",
+  "bytes": 106503
+ },
+ {
+  "path": "stars/art-data.js",
+  "bytes": 1028
+ },
+ {
+  "path": "stars/astro.js",
+  "bytes": 11365
+ },
+ {
+  "path": "stars/const-content.js",
+  "bytes": 408281
+ },
+ {
+  "path": "stars/const-dist.js",
+  "bytes": 71453
+ },
+ {
+  "path": "stars/content-data.js",
+  "bytes": 187719
+ },
+ {
+  "path": "stars/data-sky.js",
+  "bytes": 254871
+ },
+ {
+  "path": "stars/draco-loader.js",
+  "bytes": 13453
+ },
+ {
+  "path": "stars/draco/draco_decoder.js",
+  "bytes": 548080
+ },
+ {
+  "path": "stars/draco/draco_decoder.wasm",
+  "bytes": 194983
+ },
+ {
+  "path": "stars/draco/draco_wasm_wrapper.js",
+  "bytes": 53604
+ },
+ {
+  "path": "stars/elements-addon.css",
+  "bytes": 446
+ },
+ {
+  "path": "stars/elements-addon.js",
+  "bytes": 18179
+ },
+ {
+  "path": "stars/elements-data.js",
+  "bytes": 47201
+ },
+ {
+  "path": "stars/gltf-loader.js",
+  "bytes": 96550
+ },
+ {
+  "path": "stars/i18n.js",
+  "bytes": 28901
+ },
+ {
+  "path": "stars/index.html",
+  "bytes": 12606
+ },
+ {
+  "path": "stars/myth-full.js",
+  "bytes": 15191
+ },
+ {
+  "path": "stars/satellite.min.js",
+  "bytes": 22873
+ },
+ {
+  "path": "stars/stars-dual.js",
+  "bytes": 6575
+ },
+ {
+  "path": "stars/study.css",
+  "bytes": 6810
+ },
+ {
+  "path": "stars/study.js",
+  "bytes": 31616
+ },
+ {
+  "path": "stars/style.css",
+  "bytes": 12847
+ },
+ {
+  "path": "stars/three.min.js",
+  "bytes": 603562
+ },
+ {
+  "path": "stars/tle-fallback.js",
+  "bytes": 734
+ },
+ {
+  "path": "stars/viewer3d.js",
+  "bytes": 60121
+ },
+ {
+  "path": "studio-customize.css",
+  "bytes": 8325
+ },
+ {
+  "path": "studio-customize.js",
+  "bytes": 50274
+ },
+ {
+  "path": "studio-dual.css",
+  "bytes": 2650
+ },
+ {
+  "path": "studio-dual.js",
+  "bytes": 18545
+ },
+ {
+  "path": "study/data-brain-b.js",
+  "bytes": 2586931
+ },
+ {
+  "path": "study/data-brain.js",
+  "bytes": 2375439
+ },
+ {
+  "path": "study/data-cocktails.js",
+  "bytes": 578603
+ },
+ {
+  "path": "study/data-vcc.js",
+  "bytes": 40348
+ },
+ {
+  "path": "study/engine.js",
+  "bytes": 7454
+ },
+ {
+  "path": "study/index.html",
+  "bytes": 102488
+ },
+ {
+  "path": "sw.js",
+  "bytes": 822381
+ },
+ {
+  "path": "tobacco/adoption.css",
+  "bytes": 3038
+ },
+ {
+  "path": "tobacco/adoption.js",
+  "bytes": 5765
+ },
+ {
+  "path": "tobacco/apple-touch-icon-b.png",
+  "bytes": 19414
+ },
+ {
+  "path": "tobacco/apple-touch-icon-c.png",
+  "bytes": 19659
+ },
+ {
+  "path": "tobacco/blend-history.json",
+  "bytes": 850125
+ },
+ {
+  "path": "tobacco/data.js",
+  "bytes": 10444603
+ },
+ {
+  "path": "tobacco/dither.js",
+  "bytes": 4267
+ },
+ {
+  "path": "tobacco/elements-addon.css",
+  "bytes": 501
+ },
+ {
+  "path": "tobacco/elements-addon.js",
+  "bytes": 20284
+ },
+ {
+  "path": "tobacco/flavor-wheel.json",
+  "bytes": 180798
+ },
+ {
+  "path": "tobacco/icon-192-b.png",
+  "bytes": 18444
+ },
+ {
+  "path": "tobacco/icon-192-c.png",
+  "bytes": 19428
+ },
+ {
+  "path": "tobacco/icon-512-b.png",
+  "bytes": 53201
+ },
+ {
+  "path": "tobacco/icon-512-c.png",
+  "bytes": 74721
+ },
+ {
+  "path": "tobacco/icon-picker.js",
+  "bytes": 32965
+ },
+ {
+  "path": "tobacco/index.html",
+  "bytes": 387045
+ },
+ {
+  "path": "tobacco/manifest-b.webmanifest",
+  "bytes": 586
+ },
+ {
+  "path": "tobacco/manifest-c.webmanifest",
+  "bytes": 586
+ },
+ {
+  "path": "tobacco/manifest.webmanifest",
+  "bytes": 580
+ },
+ {
+  "path": "tobacco/origin-map.json",
+  "bytes": 172315
+ },
+ {
+  "path": "tobacco/tobacco-dual.js",
+  "bytes": 6457
+ },
+ {
+  "path": "tobacco/toblaw.js",
+  "bytes": 68245
+ },
+ {
+  "path": "travel/countries.js",
+  "bytes": 866152
+ },
+ {
+  "path": "travel/index.html",
+  "bytes": 77708
+ },
+ {
+  "path": "universe/app.js",
+  "bytes": 112258
+ },
+ {
+  "path": "universe/country-data.js",
+  "bytes": 291547
+ },
+ {
+  "path": "universe/earth-genres-data.js",
+  "bytes": 172151
+ },
+ {
+  "path": "universe/illustrations/anime.svg",
+  "bytes": 1144
+ },
+ {
+  "path": "universe/illustrations/arcade.svg",
+  "bytes": 1150
+ },
+ {
+  "path": "universe/illustrations/art.svg",
+  "bytes": 1163
+ },
+ {
+  "path": "universe/illustrations/atlas.svg",
+  "bytes": 1024
+ },
+ {
+  "path": "universe/illustrations/brain.svg",
+  "bytes": 1203
+ },
+ {
+  "path": "universe/illustrations/cocktails.svg",
+  "bytes": 1145
+ },
+ {
+  "path": "universe/illustrations/comics.svg",
+  "bytes": 1349
+ },
+ {
+  "path": "universe/illustrations/cosmos.svg",
+  "bytes": 1173
+ },
+ {
+  "path": "universe/illustrations/film.svg",
+  "bytes": 1654
+ },
+ {
+  "path": "universe/illustrations/hands.svg",
+  "bytes": 1066
+ },
+ {
+  "path": "universe/illustrations/manner.svg",
+  "bytes": 1229
+ },
+ {
+  "path": "universe/illustrations/medicine.svg",
+  "bytes": 1132
+ },
+ {
+  "path": "universe/illustrations/papers.svg",
+  "bytes": 1587
+ },
+ {
+  "path": "universe/illustrations/photos.svg",
+  "bytes": 1009
+ },
+ {
+  "path": "universe/illustrations/sound.svg",
+  "bytes": 2101
+ },
+ {
+  "path": "universe/illustrations/tobacco.svg",
+  "bytes": 1024
+ },
+ {
+  "path": "universe/illustrations/vocab.svg",
+  "bytes": 1180
+ },
+ {
+  "path": "universe/index.html",
+  "bytes": 8607
+ },
+ {
+  "path": "universe/three.min.js",
+  "bytes": 607784
+ },
+ {
+  "path": "universe/universe-index.json",
+  "bytes": 4787171
+ },
+ {
+  "path": "uv-earth.js",
+  "bytes": 8034
+ },
+ {
+  "path": "vocab/anime.esm.min.js",
+  "bytes": 131138
+ },
+ {
+  "path": "vocab/app.js",
+  "bytes": 28714
+ },
+ {
+  "path": "vocab/confusables.json",
+  "bytes": 10790
+ },
+ {
+  "path": "vocab/data.js",
+  "bytes": 3178613
+ },
+ {
+  "path": "vocab/elements-addon.css",
+  "bytes": 588
+ },
+ {
+  "path": "vocab/elements-addon.js",
+  "bytes": 12284
+ },
+ {
+  "path": "vocab/etymology.json",
+  "bytes": 204807
+ },
+ {
+  "path": "vocab/expansion-addon.css",
+  "bytes": 706
+ },
+ {
+  "path": "vocab/expansion-addon.js",
+  "bytes": 6125
+ },
+ {
+  "path": "vocab/favicon.svg",
+  "bytes": 653
+ },
+ {
+  "path": "vocab/flipside-vocab.js",
+  "bytes": 20013
+ },
+ {
+  "path": "vocab/i18n.js",
+  "bytes": 34109
+ },
+ {
+  "path": "vocab/icon-192.png",
+  "bytes": 46468
+ },
+ {
+  "path": "vocab/icon-512.png",
+  "bytes": 293909
+ },
+ {
+  "path": "vocab/illustrations.js",
+  "bytes": 5397
+ },
+ {
+  "path": "vocab/index.html",
+  "bytes": 31006
+ },
+ {
+  "path": "vocab/known-check.js",
+  "bytes": 2506
+ },
+ {
+  "path": "vocab/known-check.json",
+  "bytes": 1657
+ },
+ {
+  "path": "vocab/lottie.min.js",
+  "bytes": 168394
+ },
+ {
+  "path": "vocab/manifest.webmanifest",
+  "bytes": 283
+ },
+ {
+  "path": "vocab/meanings.js",
+  "bytes": 5497356
+ },
+ {
+  "path": "vocab/motion.js",
+  "bytes": 1977
+ },
+ {
+  "path": "vocab/style.css",
+  "bytes": 12096
+ },
+ {
+  "path": "vocab/three-r128.min.js",
+  "bytes": 603562
+ },
+ {
+  "path": "vocab/vocab-map.css",
+  "bytes": 8401
+ },
+ {
+  "path": "vocab/vocab-map.js",
+  "bytes": 97069
+ },
+ {
+  "path": "anime/icon-192.png",
+  "bytes": 57959
+ },
+ {
+  "path": "anime/icon-512.png",
+  "bytes": 379582
+ },
+ {
+  "path": "anime/apple-touch-icon.png",
+  "bytes": 51290
+ },
+ {
+  "path": "art/apple-touch-icon.png",
+  "bytes": 46429
+ },
+ {
+  "path": "art/icon-192.png",
+  "bytes": 52663
+ },
+ {
+  "path": "art/icon-512.png",
+  "bytes": 348312
+ },
+ {
+  "path": "brain/apple-touch-icon.png",
+  "bytes": 58944
+ },
+ {
+  "path": "brain/icon-192.png",
+  "bytes": 66595
+ },
+ {
+  "path": "brain/icon-512.png",
+  "bytes": 433652
+ },
+ {
+  "path": "journal/index.html",
+  "bytes": 127722
+ },
+ {
+  "path": "civ/apple-touch-icon.png",
+  "bytes": 48791
+ },
+ {
+  "path": "civ/icon-192.png",
+  "bytes": 55061
+ },
+ {
+  "path": "civ/icon-512.png",
+  "bytes": 364770
+ },
+ {
+  "path": "cocktails/apple-touch-icon.png",
+  "bytes": 49874
+ },
+ {
+  "path": "cocktails/icon-192.png",
+  "bytes": 56438
+ },
+ {
+  "path": "cocktails/icon-512.png",
+  "bytes": 390036
+ },
+ {
+  "path": "cocktails/daily-spotlight.js",
+  "bytes": 5297
+ },
+ {
+  "path": "comics/icon-192.png",
+  "bytes": 61140
+ },
+ {
+  "path": "comics/apple-touch-icon.png",
+  "bytes": 54066
+ },
+ {
+  "path": "comics/studies-data.js",
+  "bytes": 7664
+ },
+ {
+  "path": "comics/studies-addon.js",
+  "bytes": 4980
+ },
+ {
+  "path": "earth/apple-touch-icon.png",
+  "bytes": 51800
+ },
+ {
+  "path": "earth/icon-192.png",
+  "bytes": 58430
+ },
+ {
+  "path": "earth/icon-512.png",
+  "bytes": 364766
+ },
+ {
+  "path": "film/apple-touch-icon.png",
+  "bytes": 49304
+ },
+ {
+  "path": "film/icon-192.png",
+  "bytes": 55471
+ },
+ {
+  "path": "film/icon-512.png",
+  "bytes": 326393
+ },
+ {
+  "path": "free-atlas/apple-touch-icon.png",
+  "bytes": 50969
+ },
+ {
+  "path": "free-atlas/icon-192.png",
+  "bytes": 57845
+ },
+ {
+  "path": "free-atlas/icon-512.png",
+  "bytes": 387772
+ },
+ {
+  "path": "games/data-study.js",
+  "bytes": 21169
+ },
+ {
+  "path": "games/data-hw.js",
+  "bytes": 122313
+ },
+ {
+  "path": "signs/apple-touch-icon.png",
+  "bytes": 56076
+ },
+ {
+  "path": "medicine-guide/apple-touch-icon.png",
+  "bytes": 46001
+ },
+ {
+  "path": "photo-wall/apple-touch-icon.png",
+  "bytes": 47521
+ },
+ {
+  "path": "papers/apple-touch-icon.png",
+  "bytes": 51077
+ },
+ {
+  "path": "tobacco/apple-touch-icon.png",
+  "bytes": 51503
+ },
+ {
+  "path": "sound/apple-touch-icon.png",
+  "bytes": 60114
+ },
+ {
+  "path": "manner/apple-touch-icon.png",
+  "bytes": 56104
+ },
+ {
+  "path": "stars/apple-touch-icon.png",
+  "bytes": 47216
+ },
+ {
+  "path": "vocab/apple-touch-icon.png",
+  "bytes": 41210
+ },
+ {
+  "path": "law/apple-touch-icon.png",
+  "bytes": 49939
+ },
+ {
+  "path": "netcult/index.html",
+  "bytes": 34219
+ },
+ {
+  "path": "law/icon-192.png",
+  "bytes": 56173
+ },
+ {
+  "path": "law/icon-512.png",
+  "bytes": 349096
+ },
+ {
+  "path": "law/law-data.js",
+  "bytes": 9412
+ },
+ {
+  "path": "law/law-addon.js",
+  "bytes": 3936
+ },
+ {
+  "path": "law/daily-spotlight.js",
+  "bytes": 4305
+ },
+ {
+  "path": "listen/apple-touch-icon.png",
+  "bytes": 47559
+ },
+ {
+  "path": "listen/icon-192.png",
+  "bytes": 53670
+ },
+ {
+  "path": "listen/icon-512.png",
+  "bytes": 333277
+ },
+ {
+  "path": "manner/icon-192.png",
+  "bytes": 63360
+ },
+ {
+  "path": "manner/icon-512.png",
+  "bytes": 422953
+ },
+ {
+  "path": "medicine-guide/icon-192.png",
+  "bytes": 52048
+ },
+ {
+  "path": "medicine-guide/icon-512.png",
+  "bytes": 329300
+ },
+ {
+  "path": "medicine-guide/body3d.html",
+  "bytes": 14661
+ },
+ {
+  "path": "medicine-guide/daily-spotlight.js",
+  "bytes": 4093
+ },
+ {
+  "path": "papers/icon-192.png",
+  "bytes": 57577
+ },
+ {
+  "path": "papers/icon-512.png",
+  "bytes": 374993
+ },
+ {
+  "path": "nobel/index.html",
+  "bytes": 158125
+ },
+ {
+  "path": "papers/academy-data.js",
+  "bytes": 9714
+ },
+ {
+  "path": "papers/academy-addon.js",
+  "bytes": 3722
+ },
+ {
+  "path": "papers/daily-spotlight.js",
+  "bytes": 5450
+ },
+ {
+  "path": "photo-coach/apple-touch-icon.png",
+  "bytes": 50060
+ },
+ {
+  "path": "photo-coach/icon-192.png",
+  "bytes": 56310
+ },
+ {
+  "path": "photo-coach/icon-512.png",
+  "bytes": 345370
+ },
+ {
+  "path": "photo-wall/icon-192.png",
+  "bytes": 53641
+ },
+ {
+  "path": "photo-wall/icon-512.png",
+  "bytes": 328820
+ },
+ {
+  "path": "photo-wall/daily-spotlight.js",
+  "bytes": 5877
+ },
+ {
+  "path": "shortcuts/apple-touch-icon.png",
+  "bytes": 47322
+ },
+ {
+  "path": "shortcuts/icon-192.png",
+  "bytes": 53269
+ },
+ {
+  "path": "shortcuts/icon-512.png",
+  "bytes": 336710
+ },
+ {
+  "path": "signs/icon-192.png",
+  "bytes": 63374
+ },
+ {
+  "path": "signs/icon-512.png",
+  "bytes": 427217
+ },
+ {
+  "path": "stocktake/index.html",
+  "bytes": 127918
+ },
+ {
+  "path": "sound/icon-192.png",
+  "bytes": 67873
+ },
+ {
+  "path": "sound/icon-512.png",
+  "bytes": 427135
+ },
+ {
+  "path": "stars/icon-192.png",
+  "bytes": 53293
+ },
+ {
+  "path": "stars/icon-512.png",
+  "bytes": 334733
+ },
+ {
+  "path": "tobacco/icon-192.png",
+  "bytes": 58327
+ },
+ {
+  "path": "tobacco/icon-512.png",
+  "bytes": 389827
+ },
+ {
+  "path": "tobacco/daily-spotlight.js",
+  "bytes": 4691
+ },
+ {
+  "path": "travel/spring.js",
+  "bytes": 3331
+ },
+ {
+  "path": "travel/fs-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "travel/earth-canonical.js",
+  "bytes": 12595
+ },
+ {
+  "path": "travel/globe-places.js",
+  "bytes": 9593
+ },
+ {
+  "path": "travel/globe.js",
+  "bytes": 30791
+ },
+ {
+  "path": "universe/apple-touch-icon.png",
+  "bytes": 54782
+ },
+ {
+  "path": "universe/icon-192.png",
+  "bytes": 61845
+ },
+ {
+  "path": "universe/icon-512.png",
+  "bytes": 403412
+ },
+ {
+  "path": "vocab/daily-spotlight.js",
+  "bytes": 4512
+ },
+ {
+  "path": "vocab/ling-data.js",
+  "bytes": 9240
+ },
+ {
+  "path": "vocab/ling-addon.js",
+  "bytes": 3814
+ },
+ {
+  "path": "netcult/data.js",
+  "bytes": 1646270
+ },
+ {
+  "path": "medicine-guide/body3d-assets/fullscreen-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "medicine-guide/body3d-assets/body3d-panel-data.js",
+  "bytes": 248449
+ },
+ {
+  "path": "medicine-guide/body3d.js",
+  "bytes": 74628
+ }
+]
