@@ -5,7 +5,7 @@
  },
  {
   "path": "anime/app.js",
-  "bytes": 82304
+  "bytes": 83764
  },
  {
   "path": "anime/apple-touch-icon-b.png",
@@ -1185,7 +1185,7 @@
  },
  {
   "path": "law/app.js",
-  "bytes": 80963
+  "bytes": 82356
  },
  {
   "path": "law/apple-touch-icon.png",
@@ -4485,7 +4485,7 @@
  },
  {
   "path": "universe/app.js",
-  "bytes": 112258
+  "bytes": 112594
  },
  {
   "path": "universe/apple-touch-icon.png",
@@ -4577,7 +4577,7 @@
  },
  {
   "path": "universe/index.html",
-  "bytes": 8781
+  "bytes": 8894
  },
  {
   "path": "universe/manifest.webmanifest",
