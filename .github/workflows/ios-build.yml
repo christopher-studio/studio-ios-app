@@ -1,0 +1,92 @@
+name: iOS build (unsigned)
+
+# Test-build pipeline for the STUDIO Capacitor app.
+#
+# This repo intentionally does NOT contain the app's web assets (www/ is
+# ~317 MB). At build time the workflow checks out the public website
+# repository next to this one and assembles www/ from it, following the
+# exact file list in bundle/bundle-files.json (see tools/assemble.cjs).
+# If the site has drifted from that list, assembly fails loudly.
+#
+# Everything is UNSIGNED: CODE_SIGNING_ALLOWED=NO on every xcodebuild
+# invocation. No Apple Developer account / certificates are used.
+# Signing, provisioning and App Store Connect upload are added later,
+# once the Apple Developer Program enrollment exists (owner decision).
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 90
+    steps:
+      - name: Checkout app repo
+        uses: actions/checkout@v4
+        with:
+          path: app
+
+      - name: Checkout website repo (asset source)
+        uses: actions/checkout@v4
+        with:
+          repository: christopher-studio/christopher-studio.github.io
+          path: site
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Install dependencies
+        working-directory: app
+        run: npm ci
+
+      - name: Assemble www/ from the website checkout
+        working-directory: app
+        run: node tools/assemble.cjs --site ../site
+
+      - name: Sync web assets into the iOS project
+        working-directory: app
+        run: npx cap sync ios
+
+      - name: Build for iOS Simulator (unsigned)
+        working-directory: app/ios/App
+        run: |
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination 'platform=iOS Simulator,name=iPhone 16,OS=latest' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Archive (unsigned)
+        working-directory: app/ios/App
+        run: |
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/STUDIO.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            archive
+
+      - name: Package the unsigned app bundle from the archive
+        run: |
+          cd "$RUNNER_TEMP/STUDIO.xcarchive/Products/Applications"
+          zip -r "$RUNNER_TEMP/STUDIO-unsigned-app.zip" App.app
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-ios-unsigned
+          path: |
+            ${{ runner.temp }}/STUDIO-unsigned-app.zip
+          if-no-files-found: error
