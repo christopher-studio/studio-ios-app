@@ -16,6 +16,10 @@
   "bytes": 20107
  },
  {
+  "path": "anime/apple-touch-icon.png",
+  "bytes": 51290
+ },
+ {
   "path": "anime/assets/mp4box.all.min.js",
   "bytes": 147255
  },
@@ -96,6 +100,10 @@
   "bytes": 20988
  },
  {
+  "path": "anime/icon-192.png",
+  "bytes": 57959
+ },
+ {
   "path": "anime/icon-512-b.png",
   "bytes": 48360
  },
@@ -104,12 +112,16 @@
   "bytes": 84001
  },
  {
+  "path": "anime/icon-512.png",
+  "bytes": 379582
+ },
+ {
   "path": "anime/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "anime/index.html",
-  "bytes": 27724
+  "bytes": 27804
  },
  {
   "path": "anime/manifest-b.webmanifest",
@@ -156,8 +168,16 @@
   "bytes": 46755
  },
  {
+  "path": "art/GLTFLoader.js",
+  "bytes": 108599
+ },
+ {
   "path": "art/app.js",
   "bytes": 36601
+ },
+ {
+  "path": "art/apple-touch-icon.png",
+  "bytes": 46429
  },
  {
   "path": "art/art-dual.js",
@@ -200,10 +220,6 @@
   "bytes": 77296
  },
  {
-  "path": "art/GLTFLoader.js",
-  "bytes": 108599
- },
- {
   "path": "art/heritage-data.js",
   "bytes": 1177923
  },
@@ -224,8 +240,20 @@
   "bytes": 1637949
  },
  {
+  "path": "art/icon-192.png",
+  "bytes": 52663
+ },
+ {
+  "path": "art/icon-512.png",
+  "bytes": 348312
+ },
+ {
   "path": "art/index.html",
-  "bytes": 42888
+  "bytes": 43062
+ },
+ {
+  "path": "art/manifest.webmanifest",
+  "bytes": 461
  },
  {
   "path": "art/models3d.js",
@@ -276,6 +304,10 @@
   "bytes": 20759
  },
  {
+  "path": "brain/apple-touch-icon.png",
+  "bytes": 58944
+ },
+ {
   "path": "brain/assets/bn-meta.js",
   "bytes": 1112156
  },
@@ -317,7 +349,7 @@
  },
  {
   "path": "brain/assets/library-data.js",
-  "bytes": 11929689
+  "bytes": 12085793
  },
  {
   "path": "brain/assets/library-i18n-3.js",
@@ -428,6 +460,10 @@
   "bytes": 20500
  },
  {
+  "path": "brain/icon-192.png",
+  "bytes": 66595
+ },
+ {
   "path": "brain/icon-512-b.png",
   "bytes": 62892
  },
@@ -436,12 +472,16 @@
   "bytes": 76187
  },
  {
+  "path": "brain/icon-512.png",
+  "bytes": 433652
+ },
+ {
   "path": "brain/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "brain/index.html",
-  "bytes": 478451
+  "bytes": 478471
  },
  {
   "path": "brain/library-en.js",
@@ -476,6 +516,10 @@
   "bytes": 42087
  },
  {
+  "path": "civ/apple-touch-icon.png",
+  "bytes": 48791
+ },
+ {
   "path": "civ/data-content.js",
   "bytes": 1319299
  },
@@ -484,8 +528,20 @@
   "bytes": 52666
  },
  {
+  "path": "civ/icon-192.png",
+  "bytes": 55061
+ },
+ {
+  "path": "civ/icon-512.png",
+  "bytes": 364770
+ },
+ {
   "path": "civ/index.html",
-  "bytes": 15145
+  "bytes": 15309
+ },
+ {
+  "path": "civ/manifest.webmanifest",
+  "bytes": 453
  },
  {
   "path": "cocktails/apple-touch-icon-b.png",
@@ -494,6 +550,10 @@
  {
   "path": "cocktails/apple-touch-icon-c.png",
   "bytes": 23063
+ },
+ {
+  "path": "cocktails/apple-touch-icon.png",
+  "bytes": 49874
  },
  {
   "path": "cocktails/bar-culture.js",
@@ -548,6 +608,10 @@
   "bytes": 33397
  },
  {
+  "path": "cocktails/daily-spotlight.js",
+  "bytes": 5297
+ },
+ {
   "path": "cocktails/data-conversions.js",
   "bytes": 174794
  },
@@ -580,12 +644,20 @@
   "bytes": 23388
  },
  {
+  "path": "cocktails/icon-192.png",
+  "bytes": 56438
+ },
+ {
   "path": "cocktails/icon-512-b.png",
   "bytes": 59830
  },
  {
   "path": "cocktails/icon-512-c.png",
   "bytes": 78266
+ },
+ {
+  "path": "cocktails/icon-512.png",
+  "bytes": 390036
  },
  {
   "path": "cocktails/icon-picker.js",
@@ -620,8 +692,12 @@
   "bytes": 20112
  },
  {
+  "path": "comics/apple-touch-icon.png",
+  "bytes": 54066
+ },
+ {
   "path": "comics/data-core.js",
-  "bytes": 319865
+  "bytes": 322146
  },
  {
   "path": "comics/data-detail-1.js",
@@ -641,7 +717,7 @@
  },
  {
   "path": "comics/data-detail-5.js",
-  "bytes": 1593001
+  "bytes": 1705618
  },
  {
   "path": "comics/elements-addon.js",
@@ -649,7 +725,7 @@
  },
  {
   "path": "comics/elements-data.js",
-  "bytes": 334963
+  "bytes": 337710
  },
  {
   "path": "comics/elements-links.js",
@@ -657,15 +733,27 @@
  },
  {
   "path": "comics/extras-data.js",
-  "bytes": 564807
+  "bytes": 569824
+ },
+ {
+  "path": "comics/icon-192.png",
+  "bytes": 61140
  },
  {
   "path": "comics/index.html",
-  "bytes": 59016
+  "bytes": 59096
  },
  {
   "path": "comics/manifest.webmanifest",
   "bytes": 362
+ },
+ {
+  "path": "comics/studies-addon.js",
+  "bytes": 4980
+ },
+ {
+  "path": "comics/studies-data.js",
+  "bytes": 7664
  },
  {
   "path": "comics/volumes-addon.js",
@@ -673,7 +761,7 @@
  },
  {
   "path": "comics/volumes-data.js",
-  "bytes": 2575542
+  "bytes": 2577082
  },
  {
   "path": "credits/credits-data.js",
@@ -688,12 +776,28 @@
   "bytes": 39817
  },
  {
+  "path": "earth/apple-touch-icon.png",
+  "bytes": 51800
+ },
+ {
   "path": "earth/data.js",
   "bytes": 450636
  },
  {
+  "path": "earth/icon-192.png",
+  "bytes": 58430
+ },
+ {
+  "path": "earth/icon-512.png",
+  "bytes": 364766
+ },
+ {
   "path": "earth/index.html",
-  "bytes": 16290
+  "bytes": 16464
+ },
+ {
+  "path": "earth/manifest.webmanifest",
+  "bytes": 463
  },
  {
   "path": "earth/photo-expand.js",
@@ -726,6 +830,10 @@
  {
   "path": "film/apple-touch-icon-c.png",
   "bytes": 18705
+ },
+ {
+  "path": "film/apple-touch-icon.png",
+  "bytes": 49304
  },
  {
   "path": "film/data/awards.json",
@@ -792,12 +900,20 @@
   "bytes": 17858
  },
  {
+  "path": "film/icon-192.png",
+  "bytes": 55471
+ },
+ {
   "path": "film/icon-512-b.png",
   "bytes": 60269
  },
  {
   "path": "film/icon-512-c.png",
   "bytes": 70429
+ },
+ {
+  "path": "film/icon-512.png",
+  "bytes": 326393
  },
  {
   "path": "film/icon-picker.js",
@@ -854,6 +970,10 @@
  {
   "path": "free-atlas/apple-touch-icon-c.png",
   "bytes": 22675
+ },
+ {
+  "path": "free-atlas/apple-touch-icon.png",
+  "bytes": 50969
  },
  {
   "path": "free-atlas/atlas-data-de.js",
@@ -924,6 +1044,10 @@
   "bytes": 24229
  },
  {
+  "path": "free-atlas/icon-192.png",
+  "bytes": 57845
+ },
+ {
   "path": "free-atlas/icon-512-b.png",
   "bytes": 64315
  },
@@ -932,12 +1056,16 @@
   "bytes": 88418
  },
  {
+  "path": "free-atlas/icon-512.png",
+  "bytes": 387772
+ },
+ {
   "path": "free-atlas/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "free-atlas/index.html",
-  "bytes": 1028095
+  "bytes": 1028219
  },
  {
   "path": "free-atlas/manifest-b.webmanifest",
@@ -984,8 +1112,20 @@
   "bytes": 253322
  },
  {
+  "path": "games/data-hw.js",
+  "bytes": 122313
+ },
+ {
+  "path": "games/data-study.js",
+  "bytes": 21169
+ },
+ {
   "path": "games/index.html",
-  "bytes": 46358
+  "bytes": 46593
+ },
+ {
+  "path": "games/manifest.webmanifest",
+  "bytes": 452
  },
  {
   "path": "glossary/glossary-data.js",
@@ -1037,19 +1177,51 @@
  },
  {
   "path": "index.html",
-  "bytes": 862755
+  "bytes": 761930
+ },
+ {
+  "path": "journal/index.html",
+  "bytes": 127722
  },
  {
   "path": "law/app.js",
   "bytes": 80963
  },
  {
+  "path": "law/apple-touch-icon.png",
+  "bytes": 49939
+ },
+ {
+  "path": "law/daily-spotlight.js",
+  "bytes": 4305
+ },
+ {
   "path": "law/data.js",
   "bytes": 290467
  },
  {
+  "path": "law/icon-192.png",
+  "bytes": 56173
+ },
+ {
+  "path": "law/icon-512.png",
+  "bytes": 349096
+ },
+ {
   "path": "law/index.html",
-  "bytes": 12721
+  "bytes": 12885
+ },
+ {
+  "path": "law/law-addon.js",
+  "bytes": 3936
+ },
+ {
+  "path": "law/law-data.js",
+  "bytes": 9412
+ },
+ {
+  "path": "law/manifest.webmanifest",
+  "bytes": 455
  },
  {
   "path": "listen/abba-dancing-queen/index.html",
@@ -1090,6 +1262,10 @@
  {
   "path": "listen/amy-winehouse-back-to-black/index.html",
   "bytes": 7894
+ },
+ {
+  "path": "listen/apple-touch-icon.png",
+  "bytes": 47559
  },
  {
   "path": "listen/aretha-franklin-respect/index.html",
@@ -1398,6 +1574,14 @@
  {
   "path": "listen/howlin-wolf-smokestack-lightnin/index.html",
   "bytes": 7953
+ },
+ {
+  "path": "listen/icon-192.png",
+  "bytes": 53670
+ },
+ {
+  "path": "listen/icon-512.png",
+  "bytes": 333277
  },
  {
   "path": "listen/idina-menzel-let-it-go/index.html",
@@ -1857,15 +2041,15 @@
  },
  {
   "path": "manifest-b.webmanifest",
-  "bytes": 574
+  "bytes": 2754
  },
  {
   "path": "manifest-c.webmanifest",
-  "bytes": 574
+  "bytes": 2754
  },
  {
   "path": "manifest.webmanifest",
-  "bytes": 578
+  "bytes": 2757
  },
  {
   "path": "manner/app.js",
@@ -1878,6 +2062,10 @@
  {
   "path": "manner/apple-touch-icon-c.png",
   "bytes": 20980
+ },
+ {
+  "path": "manner/apple-touch-icon.png",
+  "bytes": 56104
  },
  {
   "path": "manner/data-contrast.json",
@@ -1916,6 +2104,10 @@
   "bytes": 21764
  },
  {
+  "path": "manner/icon-192.png",
+  "bytes": 63360
+ },
+ {
   "path": "manner/icon-512-b.png",
   "bytes": 65330
  },
@@ -1924,12 +2116,16 @@
   "bytes": 91102
  },
  {
+  "path": "manner/icon-512.png",
+  "bytes": 422953
+ },
+ {
   "path": "manner/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "manner/index.html",
-  "bytes": 137170
+  "bytes": 137240
  },
  {
   "path": "manner/manifest-b.webmanifest",
@@ -1957,7 +2153,7 @@
  },
  {
   "path": "math/data-core.js",
-  "bytes": 30234
+  "bytes": 30378
  },
  {
   "path": "math/data-detail.js",
@@ -1969,7 +2165,11 @@
  },
  {
   "path": "math/index.html",
-  "bytes": 32450
+  "bytes": 32685
+ },
+ {
+  "path": "math/manifest.webmanifest",
+  "bytes": 442
  },
  {
   "path": "medicine-guide/adoption.css",
@@ -1988,12 +2188,36 @@
   "bytes": 13896
  },
  {
+  "path": "medicine-guide/apple-touch-icon.png",
+  "bytes": 46001
+ },
+ {
+  "path": "medicine-guide/body3d-assets/body3d-panel-data.js",
+  "bytes": 248449
+ },
+ {
+  "path": "medicine-guide/body3d-assets/fullscreen-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "medicine-guide/body3d.html",
+  "bytes": 14661
+ },
+ {
+  "path": "medicine-guide/body3d.js",
+  "bytes": 74628
+ },
+ {
   "path": "medicine-guide/core-data.js",
-  "bytes": 1494901
+  "bytes": 1493959
  },
  {
   "path": "medicine-guide/core-lazy.js",
-  "bytes": 2016194
+  "bytes": 2016285
+ },
+ {
+  "path": "medicine-guide/daily-spotlight.js",
+  "bytes": 4093
  },
  {
   "path": "medicine-guide/detail3d.js",
@@ -2056,6 +2280,10 @@
   "bytes": 14931
  },
  {
+  "path": "medicine-guide/icon-192.png",
+  "bytes": 52048
+ },
+ {
   "path": "medicine-guide/icon-512-b.png",
   "bytes": 38121
  },
@@ -2064,12 +2292,16 @@
   "bytes": 42659
  },
  {
+  "path": "medicine-guide/icon-512.png",
+  "bytes": 329300
+ },
+ {
   "path": "medicine-guide/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "medicine-guide/index.html",
-  "bytes": 263840
+  "bytes": 264098
  },
  {
   "path": "medicine-guide/ing.js",
@@ -2149,23 +2381,47 @@
  },
  {
   "path": "medicine-guide/xstr.js",
-  "bytes": 3937069
+  "bytes": 3937487
  },
  {
   "path": "medicine-guide/xtr.js",
   "bytes": 3708396
  },
  {
+  "path": "netcult/data.js",
+  "bytes": 1646270
+ },
+ {
+  "path": "netcult/index.html",
+  "bytes": 34574
+ },
+ {
+  "path": "netcult/manifest.webmanifest",
+  "bytes": 454
+ },
+ {
   "path": "news/index.html",
   "bytes": 16622
  },
  {
+  "path": "nobel/index.html",
+  "bytes": 158125
+ },
+ {
   "path": "now.json",
-  "bytes": 10627
+  "bytes": 6893
  },
  {
   "path": "offline/index.html",
   "bytes": 32600
+ },
+ {
+  "path": "papers/academy-addon.js",
+  "bytes": 3722
+ },
+ {
+  "path": "papers/academy-data.js",
+  "bytes": 9714
  },
  {
   "path": "papers/apple-touch-icon-b.png",
@@ -2176,6 +2432,14 @@
   "bytes": 21844
  },
  {
+  "path": "papers/apple-touch-icon.png",
+  "bytes": 51077
+ },
+ {
+  "path": "papers/daily-spotlight.js",
+  "bytes": 5450
+ },
+ {
   "path": "papers/icon-192-b.png",
   "bytes": 17531
  },
@@ -2184,12 +2448,20 @@
   "bytes": 22101
  },
  {
+  "path": "papers/icon-192.png",
+  "bytes": 57577
+ },
+ {
   "path": "papers/icon-512-b.png",
   "bytes": 60398
  },
  {
   "path": "papers/icon-512-c.png",
   "bytes": 82492
+ },
+ {
+  "path": "papers/icon-512.png",
+  "bytes": 374993
  },
  {
   "path": "papers/icon-picker.js",
@@ -2324,6 +2596,10 @@
   "bytes": 27419
  },
  {
+  "path": "photo-coach/apple-touch-icon.png",
+  "bytes": 50060
+ },
+ {
   "path": "photo-coach/before-after.json",
   "bytes": 3736
  },
@@ -2344,12 +2620,20 @@
   "bytes": 30403
  },
  {
+  "path": "photo-coach/icon-192.png",
+  "bytes": 56310
+ },
+ {
   "path": "photo-coach/icon-512-b.png",
   "bytes": 62974
  },
  {
   "path": "photo-coach/icon-512-c.png",
   "bytes": 102496
+ },
+ {
+  "path": "photo-coach/icon-512.png",
+  "bytes": 345370
  },
  {
   "path": "photo-coach/icon-picker.js",
@@ -2382,6 +2666,14 @@
  {
   "path": "photo-wall/apple-touch-icon-c.png",
   "bytes": 19979
+ },
+ {
+  "path": "photo-wall/apple-touch-icon.png",
+  "bytes": 47521
+ },
+ {
+  "path": "photo-wall/daily-spotlight.js",
+  "bytes": 5877
  },
  {
   "path": "photo-wall/elements-addon.css",
@@ -2448,12 +2740,20 @@
   "bytes": 20800
  },
  {
+  "path": "photo-wall/icon-192.png",
+  "bytes": 53641
+ },
+ {
   "path": "photo-wall/icon-512-b.png",
   "bytes": 55321
  },
  {
   "path": "photo-wall/icon-512-c.png",
   "bytes": 78503
+ },
+ {
+  "path": "photo-wall/icon-512.png",
+  "bytes": 328820
  },
  {
   "path": "photo-wall/icon-picker.js",
@@ -2586,6 +2886,34 @@
  {
   "path": "portal-index.js",
   "bytes": 12157285
+ },
+ {
+  "path": "portal-late/account-sync.js",
+  "bytes": 67522
+ },
+ {
+  "path": "portal-late/door-magnet.js",
+  "bytes": 4493
+ },
+ {
+  "path": "portal-late/lines-left.js",
+  "bytes": 7148
+ },
+ {
+  "path": "portal-late/liquid-glass.js",
+  "bytes": 4015
+ },
+ {
+  "path": "portal-late/mikata.js",
+  "bytes": 6829
+ },
+ {
+  "path": "portal-late/pull-refresh.js",
+  "bytes": 5524
+ },
+ {
+  "path": "portal-late/spotlight-judge.js",
+  "bytes": 11789
  },
  {
   "path": "portal-lg-map.png",
@@ -2736,6 +3064,18 @@
   "bytes": 607784
  },
  {
+  "path": "shortcuts/apple-touch-icon.png",
+  "bytes": 47322
+ },
+ {
+  "path": "shortcuts/icon-192.png",
+  "bytes": 53269
+ },
+ {
+  "path": "shortcuts/icon-512.png",
+  "bytes": 336710
+ },
+ {
   "path": "shortcuts/index.html",
   "bytes": 152274
  },
@@ -2746,6 +3086,10 @@
  {
   "path": "signs/apple-touch-icon-c.png",
   "bytes": 18685
+ },
+ {
+  "path": "signs/apple-touch-icon.png",
+  "bytes": 56076
  },
  {
   "path": "signs/data-conversations.json",
@@ -3520,6 +3864,10 @@
   "bytes": 16546
  },
  {
+  "path": "signs/icon-192.png",
+  "bytes": 63374
+ },
+ {
   "path": "signs/icon-512-b.png",
   "bytes": 56076
  },
@@ -3528,12 +3876,16 @@
   "bytes": 59138
  },
  {
+  "path": "signs/icon-512.png",
+  "bytes": 427217
+ },
+ {
   "path": "signs/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "signs/index.html",
-  "bytes": 2090524
+  "bytes": 2090648
  },
  {
   "path": "signs/manifest-b.webmanifest",
@@ -3602,6 +3954,10 @@
  {
   "path": "sound/apple-touch-icon-c.png",
   "bytes": 20373
+ },
+ {
+  "path": "sound/apple-touch-icon.png",
+  "bytes": 60114
  },
  {
   "path": "sound/culture-addon.css",
@@ -3696,6 +4052,10 @@
   "bytes": 21662
  },
  {
+  "path": "sound/icon-192.png",
+  "bytes": 67873
+ },
+ {
   "path": "sound/icon-512-b.png",
   "bytes": 72129
  },
@@ -3704,12 +4064,16 @@
   "bytes": 89380
  },
  {
+  "path": "sound/icon-512.png",
+  "bytes": 427135
+ },
+ {
   "path": "sound/icon-picker.js",
   "bytes": 32965
  },
  {
   "path": "sound/index.html",
-  "bytes": 146310
+  "bytes": 146390
  },
  {
   "path": "sound/listen-addon.js",
@@ -3816,6 +4180,10 @@
   "bytes": 106503
  },
  {
+  "path": "stars/apple-touch-icon.png",
+  "bytes": 47216
+ },
+ {
   "path": "stars/art-data.js",
   "bytes": 1028
  },
@@ -3876,8 +4244,20 @@
   "bytes": 28901
  },
  {
+  "path": "stars/icon-192.png",
+  "bytes": 53293
+ },
+ {
+  "path": "stars/icon-512.png",
+  "bytes": 334733
+ },
+ {
   "path": "stars/index.html",
-  "bytes": 12606
+  "bytes": 12780
+ },
+ {
+  "path": "stars/manifest.webmanifest",
+  "bytes": 451
  },
  {
   "path": "stars/myth-full.js",
@@ -3916,6 +4296,10 @@
   "bytes": 60121
  },
  {
+  "path": "stocktake/index.html",
+  "bytes": 127918
+ },
+ {
   "path": "studio-customize.css",
   "bytes": 8325
  },
@@ -3949,15 +4333,19 @@
  },
  {
   "path": "study/engine.js",
-  "bytes": 7454
+  "bytes": 10420
  },
  {
   "path": "study/index.html",
-  "bytes": 102488
+  "bytes": 144354
+ },
+ {
+  "path": "study/manifest.webmanifest",
+  "bytes": 465
  },
  {
   "path": "sw.js",
-  "bytes": 822381
+  "bytes": 826243
  },
  {
   "path": "tobacco/adoption.css",
@@ -3976,8 +4364,16 @@
   "bytes": 19659
  },
  {
+  "path": "tobacco/apple-touch-icon.png",
+  "bytes": 51503
+ },
+ {
   "path": "tobacco/blend-history.json",
   "bytes": 850125
+ },
+ {
+  "path": "tobacco/daily-spotlight.js",
+  "bytes": 4691
  },
  {
   "path": "tobacco/data.js",
@@ -4008,12 +4404,20 @@
   "bytes": 19428
  },
  {
+  "path": "tobacco/icon-192.png",
+  "bytes": 58327
+ },
+ {
   "path": "tobacco/icon-512-b.png",
   "bytes": 53201
  },
  {
   "path": "tobacco/icon-512-c.png",
   "bytes": 74721
+ },
+ {
+  "path": "tobacco/icon-512.png",
+  "bytes": 389827
  },
  {
   "path": "tobacco/icon-picker.js",
@@ -4052,12 +4456,40 @@
   "bytes": 866152
  },
  {
+  "path": "travel/earth-canonical.js",
+  "bytes": 12595
+ },
+ {
+  "path": "travel/fs-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "travel/globe-places.js",
+  "bytes": 9593
+ },
+ {
+  "path": "travel/globe.js",
+  "bytes": 30791
+ },
+ {
   "path": "travel/index.html",
-  "bytes": 77708
+  "bytes": 77943
+ },
+ {
+  "path": "travel/manifest.webmanifest",
+  "bytes": 461
+ },
+ {
+  "path": "travel/spring.js",
+  "bytes": 3331
  },
  {
   "path": "universe/app.js",
   "bytes": 112258
+ },
+ {
+  "path": "universe/apple-touch-icon.png",
+  "bytes": 54782
  },
  {
   "path": "universe/country-data.js",
@@ -4066,6 +4498,14 @@
  {
   "path": "universe/earth-genres-data.js",
   "bytes": 172151
+ },
+ {
+  "path": "universe/icon-192.png",
+  "bytes": 61845
+ },
+ {
+  "path": "universe/icon-512.png",
+  "bytes": 403412
  },
  {
   "path": "universe/illustrations/anime.svg",
@@ -4137,7 +4577,11 @@
  },
  {
   "path": "universe/index.html",
-  "bytes": 8607
+  "bytes": 8781
+ },
+ {
+  "path": "universe/manifest.webmanifest",
+  "bytes": 449
  },
  {
   "path": "universe/three.min.js",
@@ -4160,12 +4604,20 @@
   "bytes": 28714
  },
  {
+  "path": "vocab/apple-touch-icon.png",
+  "bytes": 41210
+ },
+ {
   "path": "vocab/confusables.json",
   "bytes": 10790
  },
  {
+  "path": "vocab/daily-spotlight.js",
+  "bytes": 4512
+ },
+ {
   "path": "vocab/data.js",
-  "bytes": 3178613
+  "bytes": 3185239
  },
  {
   "path": "vocab/elements-addon.css",
@@ -4197,7 +4649,7 @@
  },
  {
   "path": "vocab/i18n.js",
-  "bytes": 34109
+  "bytes": 34408
  },
  {
   "path": "vocab/icon-192.png",
@@ -4213,7 +4665,7 @@
  },
  {
   "path": "vocab/index.html",
-  "bytes": 31006
+  "bytes": 31120
  },
  {
   "path": "vocab/known-check.js",
@@ -4222,6 +4674,14 @@
  {
   "path": "vocab/known-check.json",
   "bytes": 1657
+ },
+ {
+  "path": "vocab/ling-addon.js",
+  "bytes": 3814
+ },
+ {
+  "path": "vocab/ling-data.js",
+  "bytes": 9240
  },
  {
   "path": "vocab/lottie.min.js",
@@ -4254,393 +4714,5 @@
  {
   "path": "vocab/vocab-map.js",
   "bytes": 97069
- },
- {
-  "path": "anime/icon-192.png",
-  "bytes": 57959
- },
- {
-  "path": "anime/icon-512.png",
-  "bytes": 379582
- },
- {
-  "path": "anime/apple-touch-icon.png",
-  "bytes": 51290
- },
- {
-  "path": "art/apple-touch-icon.png",
-  "bytes": 46429
- },
- {
-  "path": "art/icon-192.png",
-  "bytes": 52663
- },
- {
-  "path": "art/icon-512.png",
-  "bytes": 348312
- },
- {
-  "path": "brain/apple-touch-icon.png",
-  "bytes": 58944
- },
- {
-  "path": "brain/icon-192.png",
-  "bytes": 66595
- },
- {
-  "path": "brain/icon-512.png",
-  "bytes": 433652
- },
- {
-  "path": "journal/index.html",
-  "bytes": 127722
- },
- {
-  "path": "civ/apple-touch-icon.png",
-  "bytes": 48791
- },
- {
-  "path": "civ/icon-192.png",
-  "bytes": 55061
- },
- {
-  "path": "civ/icon-512.png",
-  "bytes": 364770
- },
- {
-  "path": "cocktails/apple-touch-icon.png",
-  "bytes": 49874
- },
- {
-  "path": "cocktails/icon-192.png",
-  "bytes": 56438
- },
- {
-  "path": "cocktails/icon-512.png",
-  "bytes": 390036
- },
- {
-  "path": "cocktails/daily-spotlight.js",
-  "bytes": 5297
- },
- {
-  "path": "comics/icon-192.png",
-  "bytes": 61140
- },
- {
-  "path": "comics/apple-touch-icon.png",
-  "bytes": 54066
- },
- {
-  "path": "comics/studies-data.js",
-  "bytes": 7664
- },
- {
-  "path": "comics/studies-addon.js",
-  "bytes": 4980
- },
- {
-  "path": "earth/apple-touch-icon.png",
-  "bytes": 51800
- },
- {
-  "path": "earth/icon-192.png",
-  "bytes": 58430
- },
- {
-  "path": "earth/icon-512.png",
-  "bytes": 364766
- },
- {
-  "path": "film/apple-touch-icon.png",
-  "bytes": 49304
- },
- {
-  "path": "film/icon-192.png",
-  "bytes": 55471
- },
- {
-  "path": "film/icon-512.png",
-  "bytes": 326393
- },
- {
-  "path": "free-atlas/apple-touch-icon.png",
-  "bytes": 50969
- },
- {
-  "path": "free-atlas/icon-192.png",
-  "bytes": 57845
- },
- {
-  "path": "free-atlas/icon-512.png",
-  "bytes": 387772
- },
- {
-  "path": "games/data-study.js",
-  "bytes": 21169
- },
- {
-  "path": "games/data-hw.js",
-  "bytes": 122313
- },
- {
-  "path": "signs/apple-touch-icon.png",
-  "bytes": 56076
- },
- {
-  "path": "medicine-guide/apple-touch-icon.png",
-  "bytes": 46001
- },
- {
-  "path": "photo-wall/apple-touch-icon.png",
-  "bytes": 47521
- },
- {
-  "path": "papers/apple-touch-icon.png",
-  "bytes": 51077
- },
- {
-  "path": "tobacco/apple-touch-icon.png",
-  "bytes": 51503
- },
- {
-  "path": "sound/apple-touch-icon.png",
-  "bytes": 60114
- },
- {
-  "path": "manner/apple-touch-icon.png",
-  "bytes": 56104
- },
- {
-  "path": "stars/apple-touch-icon.png",
-  "bytes": 47216
- },
- {
-  "path": "vocab/apple-touch-icon.png",
-  "bytes": 41210
- },
- {
-  "path": "law/apple-touch-icon.png",
-  "bytes": 49939
- },
- {
-  "path": "netcult/index.html",
-  "bytes": 34219
- },
- {
-  "path": "law/icon-192.png",
-  "bytes": 56173
- },
- {
-  "path": "law/icon-512.png",
-  "bytes": 349096
- },
- {
-  "path": "law/law-data.js",
-  "bytes": 9412
- },
- {
-  "path": "law/law-addon.js",
-  "bytes": 3936
- },
- {
-  "path": "law/daily-spotlight.js",
-  "bytes": 4305
- },
- {
-  "path": "listen/apple-touch-icon.png",
-  "bytes": 47559
- },
- {
-  "path": "listen/icon-192.png",
-  "bytes": 53670
- },
- {
-  "path": "listen/icon-512.png",
-  "bytes": 333277
- },
- {
-  "path": "manner/icon-192.png",
-  "bytes": 63360
- },
- {
-  "path": "manner/icon-512.png",
-  "bytes": 422953
- },
- {
-  "path": "medicine-guide/icon-192.png",
-  "bytes": 52048
- },
- {
-  "path": "medicine-guide/icon-512.png",
-  "bytes": 329300
- },
- {
-  "path": "medicine-guide/body3d.html",
-  "bytes": 14661
- },
- {
-  "path": "medicine-guide/daily-spotlight.js",
-  "bytes": 4093
- },
- {
-  "path": "papers/icon-192.png",
-  "bytes": 57577
- },
- {
-  "path": "papers/icon-512.png",
-  "bytes": 374993
- },
- {
-  "path": "nobel/index.html",
-  "bytes": 158125
- },
- {
-  "path": "papers/academy-data.js",
-  "bytes": 9714
- },
- {
-  "path": "papers/academy-addon.js",
-  "bytes": 3722
- },
- {
-  "path": "papers/daily-spotlight.js",
-  "bytes": 5450
- },
- {
-  "path": "photo-coach/apple-touch-icon.png",
-  "bytes": 50060
- },
- {
-  "path": "photo-coach/icon-192.png",
-  "bytes": 56310
- },
- {
-  "path": "photo-coach/icon-512.png",
-  "bytes": 345370
- },
- {
-  "path": "photo-wall/icon-192.png",
-  "bytes": 53641
- },
- {
-  "path": "photo-wall/icon-512.png",
-  "bytes": 328820
- },
- {
-  "path": "photo-wall/daily-spotlight.js",
-  "bytes": 5877
- },
- {
-  "path": "shortcuts/apple-touch-icon.png",
-  "bytes": 47322
- },
- {
-  "path": "shortcuts/icon-192.png",
-  "bytes": 53269
- },
- {
-  "path": "shortcuts/icon-512.png",
-  "bytes": 336710
- },
- {
-  "path": "signs/icon-192.png",
-  "bytes": 63374
- },
- {
-  "path": "signs/icon-512.png",
-  "bytes": 427217
- },
- {
-  "path": "stocktake/index.html",
-  "bytes": 127918
- },
- {
-  "path": "sound/icon-192.png",
-  "bytes": 67873
- },
- {
-  "path": "sound/icon-512.png",
-  "bytes": 427135
- },
- {
-  "path": "stars/icon-192.png",
-  "bytes": 53293
- },
- {
-  "path": "stars/icon-512.png",
-  "bytes": 334733
- },
- {
-  "path": "tobacco/icon-192.png",
-  "bytes": 58327
- },
- {
-  "path": "tobacco/icon-512.png",
-  "bytes": 389827
- },
- {
-  "path": "tobacco/daily-spotlight.js",
-  "bytes": 4691
- },
- {
-  "path": "travel/spring.js",
-  "bytes": 3331
- },
- {
-  "path": "travel/fs-guard.js",
-  "bytes": 8663
- },
- {
-  "path": "travel/earth-canonical.js",
-  "bytes": 12595
- },
- {
-  "path": "travel/globe-places.js",
-  "bytes": 9593
- },
- {
-  "path": "travel/globe.js",
-  "bytes": 30791
- },
- {
-  "path": "universe/apple-touch-icon.png",
-  "bytes": 54782
- },
- {
-  "path": "universe/icon-192.png",
-  "bytes": 61845
- },
- {
-  "path": "universe/icon-512.png",
-  "bytes": 403412
- },
- {
-  "path": "vocab/daily-spotlight.js",
-  "bytes": 4512
- },
- {
-  "path": "vocab/ling-data.js",
-  "bytes": 9240
- },
- {
-  "path": "vocab/ling-addon.js",
-  "bytes": 3814
- },
- {
-  "path": "netcult/data.js",
-  "bytes": 1646270
- },
- {
-  "path": "medicine-guide/body3d-assets/fullscreen-guard.js",
-  "bytes": 8663
- },
- {
-  "path": "medicine-guide/body3d-assets/body3d-panel-data.js",
-  "bytes": 248449
- },
- {
-  "path": "medicine-guide/body3d.js",
-  "bytes": 74628
  }
 ]
