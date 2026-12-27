@@ -54,17 +54,32 @@ jobs:
         working-directory: app
         run: npx cap sync ios
 
+      - name: Show available simulators
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available
+
       - name: Build for iOS Simulator (unsigned)
         working-directory: app/ios/App
         run: |
+          set -o pipefail
           xcodebuild \
             -workspace App.xcworkspace \
             -scheme App \
             -configuration Release \
             -sdk iphonesimulator \
-            -destination 'platform=iOS Simulator,name=iPhone 16,OS=latest' \
+            -destination 'platform=iOS Simulator,name=iPhone 17,OS=latest' \
             CODE_SIGNING_ALLOWED=NO \
-            build
+            build 2>&1 | tee "$RUNNER_TEMP/xcodebuild-sim.log"
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-logs
+          path: |
+            ${{ runner.temp }}/xcodebuild-sim.log
+          if-no-files-found: ignore
 
       - name: Archive (unsigned)
         working-directory: app/ios/App
