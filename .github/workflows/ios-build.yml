@@ -6,7 +6,11 @@ name: iOS build (unsigned)
 # ~317 MB). At build time the workflow checks out the public website
 # repository next to this one and assembles www/ from it, following the
 # exact file list in bundle/bundle-files.json (see tools/assemble.cjs).
-# If the site has drifted from that list, assembly fails loudly.
+# The website checkout is PINNED to the site commit recorded in
+# bundle/bundle-meta.json (written by tools/build-bundle-list.cjs when
+# the list is regenerated), so site updates after the list was made can
+# no longer drift the build. If the pinned tree itself disagrees with
+# the list, assembly still fails loudly.
 #
 # Everything is UNSIGNED: CODE_SIGNING_ALLOWED=NO on every xcodebuild
 # invocation. No Apple Developer account / certificates are used.
@@ -28,10 +32,25 @@ jobs:
         with:
           path: app
 
-      - name: Checkout website repo (asset source)
+      - name: Read pinned website commit
+        id: bundlepin
+        run: |
+          node <<'EOF'
+          const fs = require('fs');
+          const meta = JSON.parse(fs.readFileSync('app/bundle/bundle-meta.json', 'utf8'));
+          if (!meta.siteSha) {
+            console.error('bundle/bundle-meta.json has no siteSha — regenerate the bundle list with tools/build-bundle-list.cjs');
+            process.exit(1);
+          }
+          console.log('website repo pinned at ' + meta.siteSha + ' (list generated ' + meta.generatedAt + ')');
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'site_sha=' + meta.siteSha + '\n');
+          EOF
+
+      - name: Checkout website repo (asset source, pinned)
         uses: actions/checkout@v4
         with:
           repository: christopher-studio/christopher-studio.github.io
+          ref: ${{ steps.bundlepin.outputs.site_sha }}
           path: site
           fetch-depth: 1
 
