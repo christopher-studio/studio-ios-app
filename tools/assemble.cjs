@@ -12,15 +12,24 @@
  * file missing or a different size), the script fails loudly instead of
  * silently shipping a stale or partial bundle.
  *
+ * The bundle list is pinned to one site commit in bundle/bundle-meta.json
+ * (written by tools/build-bundle-list.cjs). When that pin exists and the
+ * site checkout is a git worktree, its HEAD must equal the pinned sha —
+ * assembling from any other commit fails loudly. A non-git snapshot tree
+ * cannot be checked this way; the per-file size verification still
+ * applies. --site-sha asserts the expected pin explicitly.
+ *
  * Usage:
  *   node tools/assemble.cjs --site <path-to-site-checkout> [--out <dir>]
  *                           [--list <path-to-bundle-files.json>]
+ *                           [--site-sha <full-commit-sha>]
  *
  * Defaults: --out <repo-root>/www, --list <repo-root>/bundle/bundle-files.json
  * Exit code 0 = every listed file copied and size-verified.
  */
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
 const root = path.join(__dirname, '..');
 
@@ -51,6 +60,53 @@ const list = JSON.parse(fs.readFileSync(listFile, 'utf8'));
 if (!Array.isArray(list) || list.length === 0) {
   console.error('error: bundle list is empty or malformed: ' + listFile);
   process.exit(2);
+}
+
+// --- bundle pin check ---------------------------------------------------------
+// bundle-meta.json (next to the list) records the site commit the list was
+// generated from. If the site checkout is a git worktree, HEAD must match.
+let pinSha = arg('site-sha', null);
+const metaFile = path.join(path.dirname(listFile), 'bundle-meta.json');
+if (fs.existsSync(metaFile)) {
+  let meta = null;
+  try {
+    meta = JSON.parse(fs.readFileSync(metaFile, 'utf8'));
+  } catch (e) {
+    console.error('error: cannot parse ' + metaFile + ': ' + e.message);
+    process.exit(2);
+  }
+  if (meta && meta.siteSha) {
+    console.log(
+      'bundle pin:  ' + (meta.siteRepo || 'website repo') + ' @ ' + meta.siteSha
+    );
+    if (!pinSha) pinSha = meta.siteSha;
+  }
+}
+if (pinSha) {
+  let head = null;
+  try {
+    head = execFileSync('git', ['-C', siteRoot, 'rev-parse', 'HEAD'], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+  } catch {
+    head = null;
+  }
+  if (head && head !== pinSha) {
+    console.error(
+      '\nerror: site checkout is at ' + head + ' but the bundle list is ' +
+      'pinned to ' + pinSha + '.\nCheck out the pinned commit (CI does this ' +
+      'via bundle/bundle-meta.json) or regenerate the list with ' +
+      'tools/build-bundle-list.cjs.'
+    );
+    process.exit(1);
+  }
+  if (!head) {
+    console.log(
+      'note: site checkout is not a git worktree; pin ' + pinSha +
+      ' recorded, per-file size verification still enforced.'
+    );
+  }
 }
 
 // Start from a clean output directory so the result is exactly the list,

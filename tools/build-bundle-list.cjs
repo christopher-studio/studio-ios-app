@@ -20,9 +20,18 @@
  * tree JSON when --tree is given (the tree is the repo of record; both
  * must agree).
  *
+ * The site commit the list was generated from is pinned in
+ * bundle/bundle-meta.json (written next to the list): the CI workflow
+ * checks the website repo out at exactly that commit, so later site
+ * updates can no longer drift the build. The sha comes from --site-sha,
+ * or from `git rev-parse HEAD` when --site is a git checkout. If neither
+ * is available the meta file records null and CI fails loudly until the
+ * list is regenerated with a sha.
+ *
  * Usage:
  *   node tools/build-bundle-list.cjs --site <path-to-site-checkout>
  *                                    [--tree <repo-tree.json>]
+ *                                    [--site-sha <full-commit-sha>]
  *                                    [--out <path>]   (default: bundle/bundle-files.json)
  *
  * Run this whenever the site changes shape, review the diff of
@@ -31,6 +40,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
 const root = path.join(__dirname, '..');
 
@@ -41,6 +51,7 @@ function arg(name, fallback) {
 
 const siteDir = arg('site', null);
 const treeFile = arg('tree', null);
+let siteSha = arg('site-sha', null);
 const outFile = path.resolve(arg('out', path.join(root, 'bundle', 'bundle-files.json')));
 
 if (!siteDir) {
@@ -50,6 +61,22 @@ if (!siteDir) {
 const siteRoot = path.resolve(siteDir);
 if (!fs.existsSync(siteRoot)) {
   console.error('error: site checkout not found: ' + siteRoot);
+  process.exit(2);
+}
+
+// --- resolve the site commit this list is generated from ----------------------
+if (!siteSha) {
+  try {
+    siteSha = execFileSync('git', ['-C', siteRoot, 'rev-parse', 'HEAD'], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+  } catch {
+    siteSha = null;
+  }
+}
+if (siteSha && !/^[0-9a-f]{40}$/.test(siteSha)) {
+  console.error('error: --site-sha must be a full 40-char commit sha, got: ' + siteSha);
   process.exit(2);
 }
 
@@ -183,3 +210,24 @@ const total = entries.reduce((a, x) => a + x.bytes, 0);
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(entries, null, 1) + '\n');
 console.log('wrote ' + entries.length + ' files, ' + total + ' bytes -> ' + outFile);
+
+// Pin the site commit next to the list. The CI workflow reads this file
+// and checks the website repo out at siteSha, so the build always
+// assembles from exactly the tree this list was generated against.
+const meta = {
+  siteRepo: 'christopher-studio/christopher-studio.github.io',
+  siteSha: siteSha || null,
+  generatedAt: new Date().toISOString(),
+  fileCount: entries.length,
+  totalBytes: total,
+};
+const metaFile = path.join(path.dirname(outFile), 'bundle-meta.json');
+fs.writeFileSync(metaFile, JSON.stringify(meta, null, 1) + '\n');
+console.log('wrote pin: siteSha=' + (siteSha || 'UNKNOWN') + ' -> ' + metaFile);
+if (!siteSha) {
+  console.warn(
+    'WARNING: site sha unknown — pass --site-sha or run against a git ' +
+    'checkout of the site. CI will fail loudly until the list is ' +
+    'regenerated with a sha.'
+  );
+}
